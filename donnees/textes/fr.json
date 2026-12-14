@@ -19,7 +19,8 @@
     "confidentialite": "Politique de confidentialité : à compléter",
     "nouvelOnglet": "(nouvel onglet)",
     "calendly": "Réserver en ligne",
-    "surRdv": "Sur rendez-vous, au Spring Studio"
+    "surRdv": "Sur rendez-vous, au Spring Studio",
+    "glisser": "Faites glisser"
   },
   "pages": {
     "accueil": {
@@ -72,7 +73,8 @@
       "texte": "Massages bien-être et réflexologie à Lacroix-Falgarde, près de Toulouse. Hélène adapte chaque geste à votre corps, depuis plus de 20 ans.",
       "action": "Réserver une séance",
       "info": "7 soins · de 30 min à 1 h 30 · dès 35 €",
-      "alt": "Hélène, debout, masse le mollet d'une cliente allongée"
+      "alt": "Hélène, debout, masse le mollet d'une cliente allongée",
+      "descendre": "Descendre de la peau au muscle"
     },
     "coupe": {
       "titre": "De la peau au muscle",
@@ -89,7 +91,8 @@
         "fascia": "Fascia",
         "muscle": "Muscle"
       },
-      "palier": "Palier {n} sur 5"
+      "palier": "Palier {n} sur 5",
+      "aller": "Aller à une profondeur"
     },
     "helene": {
       "titre": "Vingt ans de gestes, une seule écoute",
@@ -141,7 +144,7 @@
     "titre2": "une même attention.",
     "texte": "Du visage aux pieds, du geste le plus doux au travail du muscle : chaque soin s'adapte à votre sensibilité, après un échange avec Hélène.",
     "info": "De 30 min à 1 h 30 · de 35 € à 120 €",
-    "filtres": "Filtrer les soins par envie",
+    "filtres": "Filtrer par envie",
     "nombre": "{n} soins",
     "zone": "Zone",
     "deroule": "Le déroulé",
@@ -153,7 +156,8 @@
     "fin": "Pas sûr du soin qu'il vous faut ? Hélène vous conseille au téléphone.",
     "altBande1": "Kobido : le visage d'une cliente entre les mains d'Hélène",
     "altBande2": "Madérothérapie : la coupe suédoise en bois",
-    "altBande3": "Réflexologie : Hélène soutient le pied"
+    "altBande3": "Réflexologie : Hélène soutient le pied",
+    "sommaire": "Les sept soins"
   },
   "tarifs": {
     "titre": "Tarifs et cartes",

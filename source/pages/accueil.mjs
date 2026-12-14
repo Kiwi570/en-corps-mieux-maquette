@@ -20,7 +20,11 @@ export default (c) => {
       <span class="ouverture-info" data-info-cle>${c.t('accueil.hero.info')}</span>
     </p>
   </div>
-  ${c.media({ nom: 'helene-debout', alt: c.s('accueil.hero.alt'), cadrage: '50% 40%', cadrageMobile: '50% 18%', priorite: true, classe: 'ouverture-photo', sizes: '(max-width: 760px) 100vw, 46vw', attrs: 'data-iris-centre data-effet="respire"' })}
+  <div class="ouverture-visuel">
+    <svg class="ondes" viewBox="-500 -500 1000 1000" aria-hidden="true" data-audit-ignorer>${[0, 1, 2, 3, 4].map((i) => html`<circle r="200" style="--i:${i}"/>`)}</svg>
+    ${c.media({ nom: 'helene-debout', alt: c.s('accueil.hero.alt'), cadrage: '50% 40%', cadrageMobile: '50% 6%', priorite: true, classe: 'ouverture-photo', sizes: '(max-width: 760px) 100vw, 46vw', attrs: 'data-iris-centre data-effet="respire"' })}
+  </div>
+  <a class="indice-defiler" href="#profondeurs" data-anime="gsap"><span class="indice-trait" aria-hidden="true"></span>${c.t('accueil.hero.descendre')}</a>
 </section>
 
 <section class="coupe" id="profondeurs" data-moment data-scene data-entete-cache data-masque-barre aria-labelledby="coupe-titre" data-paliers="${brut(JSON.stringify(c.donnees.soins.paliers.map((p) => ({ id: p.id, pression: p.pression }))).replace(/"/g, '&quot;'))}">
@@ -29,15 +33,25 @@ export default (c) => {
       <svg class="coupe-dessin" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <rect class="c-air" width="1000" height="1000"/>
         <path class="c-couche c-peau" d=""/>
+        <path class="c-reflet" d=""/>
         <path class="c-couche c-derme" d=""/>
+        <g class="c-capillaires"></g>
         <path class="c-couche c-hypo" d=""/>
         <g class="c-lobules"></g>
         <g class="c-lymphe"></g>
+        <g class="c-flux"></g>
         <path class="c-couche c-fascia" d=""/>
         <path class="c-couche c-muscle" d=""/>
         <g class="c-fibres"></g>
         <g class="c-points"></g>
-        <g class="c-doigt"><circle class="c-onde" r="58"/><circle class="c-pulpe" r="40"/></g>
+        <ellipse class="c-ombre" rx="70" ry="10"/>
+        <circle class="c-onde" r="58"/>
+        <g class="c-doigt"><g transform="rotate(-16)">
+          <path class="c-doigt-peau" d="M-40,-900 L-40,-44 C-40,-6 -20,8 0,8 C20,8 40,-6 40,-44 L40,-900 Z"/>
+          <path class="c-doigt-ongle" d="M6,-118 C6,-130 34,-130 34,-118 L34,-46 C34,-30 6,-30 6,-46 Z"/>
+          <path class="c-doigt-pli" d="M-34,-190 Q0,-178 34,-190"/>
+          <path class="c-doigt-pli" d="M-32,-206 Q0,-196 32,-206"/>
+        </g></g>
       </svg>
       <ol class="coupe-couches" aria-hidden="true">
         ${couchesCoupe.map((k, i) => html`<li class="couche-${k}" data-couche="${i}">${c.t(`accueil.coupe.couches.${k}`)}</li>`)}
@@ -49,18 +63,21 @@ export default (c) => {
         <h2 id="coupe-titre">${c.t('accueil.coupe.titre')}</h2>
         <p class="masque-ecran-bas">${c.t('accueil.coupe.texte')}</p>
       </div>
+      <div class="coupe-paliers" role="group" aria-label="${c.s('accueil.coupe.aller')}">
+        ${c.donnees.soins.paliers.map((p, i) => html`<button type="button" class="coupe-pastille" data-aller="${i}" aria-label="${c.s('accueil.coupe.palier', { n: i + 1 })} : ${p.nom}"><span aria-hidden="true">${i + 1}</span></button>`)}
+      </div>
       <div class="coupe-fiches">
         ${c.donnees.soins.paliers.map((p, i) => html`<article class="coupe-fiche fond-argile" data-palier="${i}" id="palier-${p.id}" style="--i:${i}">
-          <p class="fiche-num"><span>${i + 1}</span> / 5</p>
-          <h3>${p.nom}</h3>
-          <p class="fiche-phrase masque-ecran-bas">${p.phrase}</p>
-          <ul class="fiche-soins">
-            ${p.soins.map((id) => html`<li><a href="${c.url('soins', id)}" data-libelle="${c.libelle('soins')}"><span class="fiche-nom">${S[id].nom}</span><span class="fiche-detail">${S[id].formules[0].duree} · <span data-prix>${S[id].formules[0].prix}</span></span></a></li>`)}
-          </ul>
-          ${p.rituel ? html`<p class="fiche-rituel">${c.t('accueil.coupe.rituel')}</p>` : ''}
-          <div class="fiche-bas">
-            ${c.media({ nom: p.image, alt: p.alt, classe: 'fiche-vignette', sizes: '96px', ratio: '1 / 1' })}
-            ${c.lien('contact', { ancre: 'reserver', params: `soin=${p.soins[0]}`, classe: 'bouton', texte: c.t('accueil.coupe.reserver') })}
+          ${c.media({ nom: p.image, alt: p.alt, classe: 'fiche-photo', sizes: '(max-width: 760px) 64px, 34vw' })}
+          <div class="fiche-corps">
+            <p class="fiche-num">${c.t('accueil.coupe.palier', { n: i + 1 })}</p>
+            <h3>${p.nom}</h3>
+            <p class="fiche-phrase">${p.phrase}</p>
+            <ul class="fiche-soins">
+              ${p.soins.map((id) => html`<li><a href="${c.url('soins', id)}" data-libelle="${c.libelle('soins')}"><span class="fiche-nom">${S[id].nom}<small>${S[id].sous}</small></span><span class="fiche-detail">${S[id].formules[0].duree} · <span data-prix>${S[id].formules[0].prix}</span></span></a></li>`)}
+            </ul>
+            ${p.rituel ? html`<p class="fiche-rituel">${c.t('accueil.coupe.rituel')}</p>` : ''}
+            <p class="fiche-bas">${c.lien('contact', { ancre: 'reserver', params: `soin=${p.soins[0]}`, classe: 'bouton', texte: c.t('accueil.coupe.reserver') })}</p>
           </div>
         </article>`)}
       </div>
@@ -89,8 +106,9 @@ export default (c) => {
       <h2 data-anime="lignes">${c.t('accueil.cartes.titre')}</h2>
       <p data-anime>${c.t('accueil.cartes.texte')}</p>
     </div>
+    <div class="cartes-defile" data-defile-doigt aria-label="${c.s('accueil.cartes.titre')}">
     <ul class="cartes-liste" data-anime="cascade">
-      ${cartes.map((k) => html`<li class="carte-seances">
+      ${cartes.map((k) => html`<li class="carte-seances" data-survol="incline">
         <p class="carte-soin">${k.soin}</p>
         <p class="carte-nom">${k.nom}</p>
         <p class="carte-prix" data-prix>${k.prix}</p>
@@ -98,6 +116,8 @@ export default (c) => {
         <p class="carte-economie" data-effet="economie"><span class="economie-montant">−&nbsp;<span data-compteur="${k.economie}">${k.economie}</span>&nbsp;€</span> <span class="economie-mot">${c.t('accueil.cartes.economie')}</span></p>
       </li>`)}
     </ul>
+    </div>
+    <p class="glisser" aria-hidden="true">${c.t('commun.glisser')}</p>
     <p class="section-lien">${c.lien('tarifs', { classe: 'lien-fleche', texte: c.t('accueil.cartes.lien') })}</p>
   </div>
 </section>

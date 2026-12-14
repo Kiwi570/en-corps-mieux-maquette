@@ -74,7 +74,14 @@
           "etape": "livraison",
           "budget": 5,
           "debut": "2026-12-14T21:33:08+01:00",
-          "fin": "",
+          "fin": "2026-12-14T21:33:23+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "audit complet",
+          "budget": 0,
+          "debut": "2026-12-14T21:36:22+01:00",
+          "fin": "2026-12-14T21:57:30+01:00",
           "horloge": true
         }
       ],
@@ -105,8 +112,8 @@
       "audit": {
         "niveau": "",
         "echecsPremierPassage": 22,
-        "passes": 4,
-        "minutesDePasses": 26,
+        "passes": 5,
+        "minutesDePasses": 47,
         "relances": 0,
         "corrections": [],
         "passesNotees": [
@@ -170,6 +177,19 @@
             "aRegarder": 1,
             "statut": "complet",
             "parControle": {}
+          },
+          {
+            "id": "20261214-213622-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-14T21:36:22+01:00",
+            "fin": "2026-12-14T21:57:15+01:00",
+            "minutes": 20.9,
+            "echecs": 0,
+            "aRegarder": 17,
+            "statut": "complet",
+            "parControle": {}
           }
         ],
         "premierPassage": {
@@ -183,6 +203,115 @@
             "accessibilité (axe) : aria-prohibited-attr": 1,
             "section sans effet au défilement": 1
           }
+        }
+      },
+      "effetsRetires": [],
+      "notes": ""
+    },
+    {
+      "version": 2,
+      "skill": "v11.2.4",
+      "perimetre": [],
+      "etapes": [
+        {
+          "etape": "audit d'expérience v2",
+          "budget": 20,
+          "debut": "2026-12-14T23:40:43+01:00",
+          "fin": "2026-12-14T23:43:22+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "corrections v2",
+          "budget": 60,
+          "debut": "2026-12-14T23:43:22+01:00",
+          "fin": "2026-12-14T23:49:50+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "audit v2",
+          "budget": 0,
+          "debut": "2026-12-14T23:49:50+01:00",
+          "fin": "2026-12-15T00:12:32+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "audit complet v2",
+          "budget": 0,
+          "debut": "2026-12-15T00:12:32+01:00",
+          "fin": "2026-12-15T00:33:01+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "livraison v2",
+          "budget": 0,
+          "debut": "2026-12-15T00:33:01+01:00",
+          "fin": "",
+          "horloge": true
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [],
+      "moment": {
+        "famille": "",
+        "phrase": "",
+        "forme": "",
+        "avance": "",
+        "minutes": 0
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "",
+        "echecsPremierPassage": 0,
+        "passes": 3,
+        "minutesDePasses": 39,
+        "relances": 0,
+        "corrections": [],
+        "passesNotees": [
+          {
+            "id": "20261214-234950-standard",
+            "niveau": "standard",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-14T23:49:50+01:00",
+            "fin": "2026-12-15T00:06:32+01:00",
+            "minutes": 16.7,
+            "echecs": 0,
+            "aRegarder": 16,
+            "statut": "INCOMPLET",
+            "parControle": {}
+          },
+          {
+            "id": "20261215-000647-standard-partiel",
+            "niveau": "standard",
+            "pages": "toutes",
+            "etapes": "fichiers,films",
+            "debut": "2026-12-15T00:06:47+01:00",
+            "fin": "2026-12-15T00:08:54+01:00",
+            "minutes": 2.1,
+            "echecs": 0,
+            "aRegarder": 1,
+            "statut": "complet",
+            "parControle": {}
+          },
+          {
+            "id": "20261215-001232-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-15T00:12:32+01:00",
+            "fin": "2026-12-15T00:32:51+01:00",
+            "minutes": 20.3,
+            "echecs": 0,
+            "aRegarder": 16,
+            "statut": "complet",
+            "parControle": {}
+          }
+        ],
+        "premierPassage": {
+          "id": "20261214-234950-standard",
+          "echecs": 0,
+          "parControle": {}
         }
       },
       "effetsRetires": [],

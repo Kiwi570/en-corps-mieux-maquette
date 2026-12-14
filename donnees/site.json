@@ -2,7 +2,7 @@
   "nom": "En Corps Mieux by Ln",
   "adresse": "https://en-corps-mieux-maquette.vercel.app",
   "siteActuel": "www.en-corps-mieux-by-ln.fr",
-  "version": 1,
+  "version": 2,
   "langues": ["fr"],
   "navigation": ["accueil", "soins", "tarifs", "helene", "contact"],
   "actionEntete": { "page": "contact", "ancre": "reserver" },

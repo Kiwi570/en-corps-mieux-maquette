@@ -63,12 +63,14 @@ export default (c) => html`
 </section>
 
 <section class="helene-fin" id="suite">
-  <div class="conteneur helene-fin-bande">
-    <div>
+  <div class="conteneur helene-fin-panneau">
+    <div class="helene-fin-tete">
       <h2 data-anime="lignes">${c.t('helene.finTitre')}</h2>
       <p data-anime>${c.t('helene.finTexte')}</p>
     </div>
-    <p data-anime>${c.lien('soins', { classe: 'bouton' })}</p>
+    <ul class="helene-fin-soins" data-anime="cascade">
+      ${c.donnees.soins.soins.map((s) => html`<li>${c.lien('soins', { ancre: s.id, texte: html`<span class="pill-nom">${s.nom}</span><span class="pill-detail">${s.formules[0].duree} · ${s.formules[0].prix}</span>` })}</li>`)}
+    </ul>
   </div>
 </section>
 `;

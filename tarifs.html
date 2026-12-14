@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/spectral-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Spectral';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Spectral repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#4B5A36">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -136,25 +136,70 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <h2 data-anime="lignes">Les soins, un par un</h2>
     <div class="tarifs-liste" data-anime="cascade">
       <div class="tarif-soin">
-        <h3><a href="/soins#kobido" data-libelle="Les soins">Kobido</a></h3>
+        <div class="tarif-tete">
+          <figure class="media tarif-vignette" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/kobido-1168.webp" srcset="/assets/images/kobido-480.webp 480w, /assets/images/kobido-640.webp 640w, /assets/images/kobido-1168.webp 1168w" sizes="64px" alt="" width="1168" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <h3><a href="/soins#kobido" data-libelle="Les soins">Kobido</a></h3>
+        </div>
         <ul><li><span class="formule-nom">Séance</span><span class="formule-duree">1 h</span><span class="formule-prix" data-prix>85 €</span></li></ul>
       </div><div class="tarif-soin">
-        <h3><a href="/soins#madero" data-libelle="Les soins">Madérothérapie</a></h3>
+        <div class="tarif-tete">
+          <figure class="media tarif-vignette" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/madero-coupe-1168.webp" srcset="/assets/images/madero-coupe-480.webp 480w, /assets/images/madero-coupe-640.webp 640w, /assets/images/madero-coupe-1168.webp 1168w" sizes="64px" alt="" width="1168" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <h3><a href="/soins#madero" data-libelle="Les soins">Madérothérapie</a></h3>
+        </div>
         <ul><li><span class="formule-nom">1 zone</span><span class="formule-duree">1 h</span><span class="formule-prix" data-prix>85 €</span></li><li><span class="formule-nom">2 zones</span><span class="formule-duree">1 h 30</span><span class="formule-prix" data-prix>120 €</span></li></ul>
       </div><div class="tarif-soin">
-        <h3><a href="/soins#drainage" data-libelle="Les soins">Drainage lymphatique</a></h3>
+        <div class="tarif-tete">
+          <figure class="media tarif-vignette" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/drainage-1168.webp" srcset="/assets/images/drainage-480.webp 480w, /assets/images/drainage-640.webp 640w, /assets/images/drainage-1168.webp 1168w" sizes="64px" alt="" width="1168" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <h3><a href="/soins#drainage" data-libelle="Les soins">Drainage lymphatique</a></h3>
+        </div>
         <ul><li><span class="formule-nom">Séance</span><span class="formule-duree">1 h</span><span class="formule-prix" data-prix>85 €</span></li><li><span class="formule-nom">Rituel Légèreté (drainage et pressothérapie JOLT)</span><span class="formule-duree">1 h 30</span><span class="formule-prix" data-prix>120 €</span></li></ul>
       </div><div class="tarif-soin">
-        <h3><a href="/soins#jolt" data-libelle="Les soins">Pressothérapie JOLT</a></h3>
+        <div class="tarif-tete">
+          <span class="tarif-vignette tarif-vignette--jolt" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h3><a href="/soins#jolt" data-libelle="Les soins">Pressothérapie JOLT</a></h3>
+        </div>
         <ul><li><span class="formule-nom">Séance</span><span class="formule-duree">30 min</span><span class="formule-prix" data-prix>35 €</span></li><li><span class="formule-nom">Rituel Légèreté (drainage et pressothérapie)</span><span class="formule-duree">1 h 30</span><span class="formule-prix" data-prix>120 €</span></li></ul>
       </div><div class="tarif-soin">
-        <h3><a href="/soins#deep" data-libelle="Les soins">Deep Tissue</a></h3>
+        <div class="tarif-tete">
+          <figure class="media tarif-vignette" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/deep-dos-1168.webp" srcset="/assets/images/deep-dos-480.webp 480w, /assets/images/deep-dos-640.webp 640w, /assets/images/deep-dos-1168.webp 1168w" sizes="64px" alt="" width="1168" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <h3><a href="/soins#deep" data-libelle="Les soins">Deep Tissue</a></h3>
+        </div>
         <ul><li><span class="formule-nom">Séance</span><span class="formule-duree">1 h</span><span class="formule-prix" data-prix>75 €</span></li><li><span class="formule-nom">Récup Jambes, après le sport ou une randonnée</span><span class="formule-duree">30 min</span><span class="formule-prix" data-prix>45 €</span></li></ul>
       </div><div class="tarif-soin">
-        <h3><a href="/soins#shiatsu" data-libelle="Les soins">Shiatsu</a></h3>
+        <div class="tarif-tete">
+          <figure class="media tarif-vignette" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/shiatsu-1168.webp" srcset="/assets/images/shiatsu-480.webp 480w, /assets/images/shiatsu-640.webp 640w, /assets/images/shiatsu-1168.webp 1168w" sizes="64px" alt="" width="1168" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <h3><a href="/soins#shiatsu" data-libelle="Les soins">Shiatsu</a></h3>
+        </div>
         <ul><li><span class="formule-nom">Séance</span><span class="formule-duree">1 h 30</span><span class="formule-prix" data-prix>90 €</span></li><li><span class="formule-nom">Option moxibustion</span><span class="formule-duree">10 min</span><span class="formule-prix" data-prix>+ 10 €</span></li></ul>
       </div><div class="tarif-soin">
-        <h3><a href="/soins#reflexo" data-libelle="Les soins">Réflexologie plantaire</a></h3>
+        <div class="tarif-tete">
+          <figure class="media tarif-vignette" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/reflexo-cheville-1168.webp" srcset="/assets/images/reflexo-cheville-480.webp 480w, /assets/images/reflexo-cheville-640.webp 640w, /assets/images/reflexo-cheville-1168.webp 1168w" sizes="64px" alt="" width="1168" height="779" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <h3><a href="/soins#reflexo" data-libelle="Les soins">Réflexologie plantaire</a></h3>
+        </div>
         <ul><li><span class="formule-nom">Séance</span><span class="formule-duree">50 min</span><span class="formule-prix" data-prix>65 €</span></li></ul>
       </div>
     </div>

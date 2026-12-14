@@ -1,0 +1,17 @@
+{
+ "id": "20261215-000647-standard-partiel",
+ "date": "2026-12-14T23:08:54.939Z",
+ "date_locale": "2026-12-15T00:08:54+01:00",
+ "niveau": "standard",
+ "pages": "toutes",
+ "etapes": [
+  "fichiers",
+  "films"
+ ],
+ "version": "2",
+ "echecs": 0,
+ "aRegarder": 1,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

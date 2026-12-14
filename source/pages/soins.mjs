@@ -35,11 +35,17 @@ export default (c) => {
 </section>
 
 <section class="soins-liste fond-argile" id="liste">
-  <div class="conteneur">
-    <div class="filtres" role="group" aria-label="${c.s('soins.filtres')}">
-      ${envies.map((e, i) => html`<button type="button" class="filtre" data-envie="${e.id}" aria-pressed="${i === 0 ? 'true' : 'false'}">${e.nom}</button>`)}
+  <div class="conteneur soins-grille">
+    <aside class="soins-cote">
+      <p class="soins-cote-titre" id="filtres-titre">${c.t('soins.filtres')}</p>
+      <div class="filtres" role="group" aria-labelledby="filtres-titre" data-defile-doigt>
+        ${envies.map((e, i) => html`<button type="button" class="filtre" data-envie="${e.id}" aria-pressed="${i === 0 ? 'true' : 'false'}">${e.nom}</button>`)}
+      </div>
       <p class="filtres-nombre" aria-live="polite" data-nombre-modele="${c.s('soins.nombre')}">${c.t('soins.nombre', { n: soins.length })}</p>
-    </div>
+      <nav class="soins-sommaire" aria-label="${c.s('soins.sommaire')}">
+        <ol>${soins.map((s) => html`<li data-sommaire="${s.id}"><a href="#${s.id}"><span class="sommaire-nom">${s.nom}</span><span class="sommaire-detail">${s.formules[0].duree} · <span data-prix>${s.formules[0].prix}</span></span></a></li>`)}</ol>
+      </nav>
+    </aside>
     <div class="fiches-soins">
       ${soins.map((s, i) => html`<article class="fiche-soin${i % 2 ? ' fiche-soin--inverse' : ''}" id="${s.id}" data-envies="${s.envies.join(' ')}">
         ${s.image ? c.media({ nom: s.image, alt: s.alt, classe: 'fiche-soin-photo', sizes: '(max-width: 760px) 92vw, 40vw', attrs: 'data-fx="parallaxe" data-fx-force="6"' }) : jolt(c)}

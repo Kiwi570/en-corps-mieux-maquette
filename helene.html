@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/spectral-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Spectral';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Spectral repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#4B5A36">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -184,12 +184,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="helene-fin" id="suite">
-  <div class="conteneur helene-fin-bande">
-    <div>
+  <div class="conteneur helene-fin-panneau">
+    <div class="helene-fin-tete">
       <h2 data-anime="lignes">Le soin qui vous ressemble</h2>
       <p data-anime>Parcourez les sept soins, leurs déroulés et leurs prix.</p>
     </div>
-    <p data-anime><a href="/soins" class="bouton" data-libelle="Les soins">Les soins</a></p>
+    <ul class="helene-fin-soins" data-anime="cascade">
+      <li><a href="/soins#kobido" data-libelle="Les soins"><span class="pill-nom">Kobido</span><span class="pill-detail">1 h · 85 €</span></a></li><li><a href="/soins#madero" data-libelle="Les soins"><span class="pill-nom">Madérothérapie</span><span class="pill-detail">1 h · 85 €</span></a></li><li><a href="/soins#drainage" data-libelle="Les soins"><span class="pill-nom">Drainage lymphatique</span><span class="pill-detail">1 h · 85 €</span></a></li><li><a href="/soins#jolt" data-libelle="Les soins"><span class="pill-nom">Pressothérapie JOLT</span><span class="pill-detail">30 min · 35 €</span></a></li><li><a href="/soins#deep" data-libelle="Les soins"><span class="pill-nom">Deep Tissue</span><span class="pill-detail">1 h · 75 €</span></a></li><li><a href="/soins#shiatsu" data-libelle="Les soins"><span class="pill-nom">Shiatsu</span><span class="pill-detail">1 h 30 · 90 €</span></a></li><li><a href="/soins#reflexo" data-libelle="Les soins"><span class="pill-nom">Réflexologie plantaire</span><span class="pill-detail">50 min · 65 €</span></a></li>
+    </ul>
   </div>
 </section>
 </main>

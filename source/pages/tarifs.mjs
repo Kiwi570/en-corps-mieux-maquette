@@ -31,7 +31,10 @@ export default (c) => {
     <h2 data-anime="lignes">${c.t('tarifs.tableau')}</h2>
     <div class="tarifs-liste" data-anime="cascade">
       ${soins.map((s) => html`<div class="tarif-soin">
-        <h3>${c.lien('soins', { ancre: s.id, texte: s.nom })}</h3>
+        <div class="tarif-tete">
+          ${s.image ? c.media({ nom: s.image, alt: '', classe: 'tarif-vignette', sizes: '64px', ratio: '1 / 1' }) : html`<span class="tarif-vignette tarif-vignette--jolt" aria-hidden="true"><i></i><i></i><i></i></span>`}
+          <h3>${c.lien('soins', { ancre: s.id, texte: s.nom })}</h3>
+        </div>
         <ul>${s.formules.map((f) => html`<li><span class="formule-nom">${f.nom}</span><span class="formule-duree">${f.duree}</span><span class="formule-prix" data-prix>${f.prix}</span></li>`)}</ul>
       </div>`)}
     </div>

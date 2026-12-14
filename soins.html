@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/spectral-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/figtree-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Spectral';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Spectral repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Figtree repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#4B5A36">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -139,11 +139,17 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="soins-liste fond-argile" id="liste">
-  <div class="conteneur">
-    <div class="filtres" role="group" aria-label="Filtrer les soins par envie">
-      <button type="button" class="filtre" data-envie="tous" aria-pressed="true">Tous les soins</button><button type="button" class="filtre" data-envie="detente" aria-pressed="false">Détente</button><button type="button" class="filtre" data-envie="legerete" aria-pressed="false">Légèreté</button><button type="button" class="filtre" data-envie="recuperation" aria-pressed="false">Récupération</button><button type="button" class="filtre" data-envie="visage" aria-pressed="false">Visage</button>
+  <div class="conteneur soins-grille">
+    <aside class="soins-cote">
+      <p class="soins-cote-titre" id="filtres-titre">Filtrer par envie</p>
+      <div class="filtres" role="group" aria-labelledby="filtres-titre" data-defile-doigt>
+        <button type="button" class="filtre" data-envie="tous" aria-pressed="true">Tous les soins</button><button type="button" class="filtre" data-envie="detente" aria-pressed="false">Détente</button><button type="button" class="filtre" data-envie="legerete" aria-pressed="false">Légèreté</button><button type="button" class="filtre" data-envie="recuperation" aria-pressed="false">Récupération</button><button type="button" class="filtre" data-envie="visage" aria-pressed="false">Visage</button>
+      </div>
       <p class="filtres-nombre" aria-live="polite" data-nombre-modele="{n} soins">7 soins</p>
-    </div>
+      <nav class="soins-sommaire" aria-label="Les sept soins">
+        <ol><li data-sommaire="kobido"><a href="#kobido"><span class="sommaire-nom">Kobido</span><span class="sommaire-detail">1 h · <span data-prix>85 €</span></span></a></li><li data-sommaire="madero"><a href="#madero"><span class="sommaire-nom">Madérothérapie</span><span class="sommaire-detail">1 h · <span data-prix>85 €</span></span></a></li><li data-sommaire="drainage"><a href="#drainage"><span class="sommaire-nom">Drainage lymphatique</span><span class="sommaire-detail">1 h · <span data-prix>85 €</span></span></a></li><li data-sommaire="jolt"><a href="#jolt"><span class="sommaire-nom">Pressothérapie JOLT</span><span class="sommaire-detail">30 min · <span data-prix>35 €</span></span></a></li><li data-sommaire="deep"><a href="#deep"><span class="sommaire-nom">Deep Tissue</span><span class="sommaire-detail">1 h · <span data-prix>75 €</span></span></a></li><li data-sommaire="shiatsu"><a href="#shiatsu"><span class="sommaire-nom">Shiatsu</span><span class="sommaire-detail">1 h 30 · <span data-prix>90 €</span></span></a></li><li data-sommaire="reflexo"><a href="#reflexo"><span class="sommaire-nom">Réflexologie plantaire</span><span class="sommaire-detail">50 min · <span data-prix>65 €</span></span></a></li></ol>
+      </nav>
+    </aside>
     <div class="fiches-soins">
       <article class="fiche-soin" id="kobido" data-envies="visage detente">
         <figure class="media fiche-soin-photo" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">

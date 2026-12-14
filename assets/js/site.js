@@ -1,6 +1,6 @@
 /* En Corps Mieux by Ln : effets propres au projet. Chaque effet porte data-effet="nom-du-plan".
    Le moment de l'accueil est la coupe « De la peau au muscle » (coupe()). */
-import { demarrer, boucle, etat, versObjet, quand, suivre as suivreGouttiere, lacher } from './socle/index.js?v=1';
+import { demarrer, boucle, etat, versObjet, quand, suivre as suivreGouttiere, lacher } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const ST = () => window.ScrollTrigger;
@@ -29,51 +29,62 @@ function coupe() {
   const paliers = JSON.parse(section.dataset.paliers || '[]');
   const fiches = $$('.coupe-fiche', section);
   const libelles = $$('.coupe-couches li', section);
+  const pastilles = $$('.coupe-pastille', section);
   const couches = ['.c-peau', '.c-derme', '.c-hypo', '.c-fascia', '.c-muscle'].map((s) => $(s, svg));
   const BASE = [200, 250, 392, 612, 634], K = [1, .9, .74, .56, .52];
   const X = Array.from({ length: 41 }, (_, i) => i * 25);
   const g = (x, cx, w) => Math.exp(-(((x - cx) / w) ** 2));
+  const hasard = (n) => { const v = Math.sin(n * 127.1) * 43758.5453; return v - Math.floor(v); };
+  const el = (nom, parent, attrs = {}) => { const e = document.createElementNS(NS, nom); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; };
 
-  /* Décor fixe : lobules de graisse, vaisseaux lymphatiques, fibres du muscle, points du shiatsu. */
+  /* Décor : lobules de graisse irréguliers, capillaires, vaisseaux lymphatiques, fibres, points du shiatsu. */
   const lob = $('.c-lobules', svg), lym = $('.c-lymphe', svg), fib = $('.c-fibres', svg), pts = $('.c-points', svg);
+  const cap = $('.c-capillaires', svg), flux = $('.c-flux', svg), reflet = $('.c-reflet', svg);
   const lobules = [];
-  for (let r = 0; r < 3; r++) for (let x = 30 + (r % 2) * 44; x < 1000; x += 88) {
-    const c = document.createElementNS(NS, 'ellipse'), v = (x * 7 + r * 13) % 11;
-    c.setAttribute('cx', x + (v - 5) * 3); c.setAttribute('cy', 436 + r * 60 + (v % 4) * 4); c.setAttribute('rx', 30 + v); c.setAttribute('ry', 19 + (v % 5));
-    lob.appendChild(c); lobules.push({ c, x, k: lisse(.8, .66, r / 2) });
+  for (let r = 0, n = 0; r < 5; r++) for (let x = 8 + (r % 2) * 27; x < 1010; x += 54 + hasard(r * 31) * 10, n++) {
+    const y = 414 + r * 38 + (hasard(n) - .5) * 12, rx = 15 + hasard(n + 7) * 13, ry = rx * (.6 + hasard(n + 3) * .25);
+    const e = el('ellipse', lob, { cx: (x + (hasard(n + 11) - .5) * 16).toFixed(1), cy: y.toFixed(1), rx: rx.toFixed(1), ry: ry.toFixed(1), transform: '' });
+    lobules.push({ c: e, x, k: lisse(.8, .62, r / 4) });
   }
-  const traits = (groupe, liste) => liste.map((t) => { const p = document.createElementNS(NS, 'path'); groupe.appendChild(p); return { p, ...t }; });
-  const vaisseaux = traits(lym, [{ y: 300, a: 16, ph: 0, k: .86 }, { y: 352, a: 12, ph: 2, k: .8 }]);
-  const noeuds = [180, 520, 840].map((x) => { const c = document.createElementNS(NS, 'circle'); c.setAttribute('r', 17); lym.appendChild(c); return { c, x }; });
-  const fibres = traits(fib, Array.from({ length: 8 }, (_, i) => ({ y: 668 + i * 44, a: 6, ph: i, k: lisse(.5, .3, i / 7) })));
-  const meridien = document.createElementNS(NS, 'path'); pts.appendChild(meridien);
-  const POINTS = [340, 500, 660];
-  const points = POINTS.map((x) => { const c = document.createElementNS(NS, 'circle'); c.setAttribute('r', 12); pts.appendChild(c); return { c, x }; });
-  const doigt = $('.c-doigt', svg), onde = $('.c-onde', svg);
+  const traits = (groupe, liste) => liste.map((t) => ({ p: el('path', groupe), ...t }));
+  const capillaires = traits(cap, [{ y: 282, a: 9, ph: 1, k: .9, f: 38 }, { y: 318, a: 7, ph: 3.5, k: .88, f: 30 }, { y: 356, a: 8, ph: 5, k: .86, f: 44 }]);
+  const vaisseaux = traits(lym, [{ y: 300, a: 16, ph: 0, k: .86, f: 62 }, { y: 352, a: 12, ph: 2, k: .8, f: 62 }]);
+  const noeuds = [180, 520, 840].map((x) => ({ c: el('circle', lym, { r: 17 }), x }));
+  const fibres = traits(fib, Array.from({ length: 8 }, (_, i) => ({ y: 668 + i * 44, a: 6, ph: i, k: lisse(.5, .3, i / 7), f: 62 })));
+  const meridien = el('path', pts);
+  const points = [340, 500, 660].map((x) => ({ c: el('circle', pts, { r: 12 }), x }));
+  const gouttes = Array.from({ length: 16 }, (_, i) => ({ c: el('circle', flux, { r: 5 }), v: vaisseaux[i % 2], x0: (i * 137) % 1000, vit: 60 + (i % 4) * 14 }));
+  const doigt = $('.c-doigt', svg), onde = $('.c-onde', svg), ombre = $('.c-ombre', svg);
 
-  let dernier = '';
+  const cs = { p: .04, cx: 500, w: 150, k: 0 };
+  const dip = (x, k) => 240 * cs.p * k * g(x, cs.cx, cs.w);
+  const yTrait = (t, x) => t.y + t.a * Math.sin(x / t.f + t.ph) + dip(x, t.k);
+  const ondule = (t) => 'M' + X.map((x) => `${x},${yTrait(t, x).toFixed(1)}`).join(' L');
+  const surface = (x) => BASE[0] + dip(x, 1);
+
+  let dernier = -1;
   function dessiner(p, cx, actif, montrePoints) {
-    const D = 240 * p, w = 150 + 70 * p;
-    const dip = (x, k) => D * k * g(x, cx, w);
-    couches.forEach((el, i) => {
-      const d = 'M' + X.map((x) => `${x},${(BASE[i] + dip(x, K[i])).toFixed(1)}`).join(' L') + ' L1000,1000 L0,1000 Z';
-      el.setAttribute('d', d);
-    });
+    cs.p = p; cs.cx = cx; cs.w = 150 + 70 * p; cs.k = actif;
+    couches.forEach((c, i) => c.setAttribute('d', 'M' + X.map((x) => `${x},${(BASE[i] + dip(x, K[i])).toFixed(1)}`).join(' L') + ' L1000,1000 L0,1000 Z'));
+    reflet.setAttribute('d', 'M' + X.map((x) => `${x},${(surface(x) + 7).toFixed(1)}`).join(' L'));
     lobules.forEach((l) => l.c.setAttribute('transform', `translate(0 ${dip(l.x, l.k).toFixed(1)})`));
-    const ondule = (t) => 'M' + X.map((x) => `${x},${(t.y + t.a * Math.sin(x / 62 + t.ph) + dip(x, t.k)).toFixed(1)}`).join(' L');
+    capillaires.forEach((t) => t.p.setAttribute('d', ondule(t)));
     vaisseaux.forEach((t) => t.p.setAttribute('d', ondule(t)));
-    noeuds.forEach((n) => { n.c.setAttribute('cx', n.x); n.c.setAttribute('cy', (300 + 16 * Math.sin(n.x / 62) + dip(n.x, .86)).toFixed(1)); });
+    noeuds.forEach((n) => { n.c.setAttribute('cx', n.x); n.c.setAttribute('cy', yTrait(vaisseaux[0], n.x).toFixed(1)); });
     fibres.forEach((t) => t.p.setAttribute('d', ondule(t)));
-    const surface = (x) => BASE[0] + dip(x, 1);
     meridien.setAttribute('d', 'M' + X.filter((x) => x >= 220 && x <= 780).map((x) => `${x},${(surface(x) + 18).toFixed(1)}`).join(' L'));
     points.forEach((q) => { q.c.setAttribute('cx', q.x); q.c.setAttribute('cy', (surface(q.x) + 18).toFixed(1)); });
     pts.style.opacity = montrePoints ? 1 : 0;
-    doigt.setAttribute('transform', `translate(${cx.toFixed(1)} ${(surface(cx) - 44).toFixed(1)})`);
+    const ys = surface(cx);
+    doigt.setAttribute('transform', `translate(${cx.toFixed(1)} ${(ys - 2).toFixed(1)})`);
+    onde.setAttribute('cx', cx.toFixed(1)); onde.setAttribute('cy', ys.toFixed(1));
+    ombre.setAttribute('cx', cx.toFixed(1)); ombre.setAttribute('cy', (ys + 4).toFixed(1));
+    ombre.style.opacity = (.25 + p * .5).toFixed(2);
     section.style.setProperty('--pression', p.toFixed(3));
-    const cle = actif + '';
-    if (cle !== dernier) {
-      dernier = cle;
+    if (actif !== dernier) {
+      dernier = actif;
       fiches.forEach((f, i) => f.classList.toggle('actif', i === actif));
+      pastilles.forEach((b, i) => { b.classList.toggle('actif', i === actif); b.setAttribute('aria-current', i === actif ? 'step' : 'false'); });
       paliers.forEach((pal) => section.classList.remove(`palier-${pal.id}`));
       if (paliers[actif]) section.classList.add(`palier-${paliers[actif].id}`);
       const couche = [0, 1, 2, 4, 0][actif];
@@ -96,20 +107,56 @@ function coupe() {
   }
   suivre(0);
 
+  let st = null;
   if (ST() && !final()) {
-    ST().create({ trigger: section, start: 'top top', end: 'bottom bottom', onUpdate: (st) => suivre(st.progress), onRefresh: (st) => suivre(st.progress) });
+    st = ST().create({ trigger: section, start: 'top top', end: 'bottom bottom', onUpdate: (t) => suivre(t.progress), onRefresh: (t) => suivre(t.progress) });
   } else {
     fiches.forEach((f) => f.classList.add('actif'));
   }
-  /* L'onde autour du doigt respire tant que la coupe est à l'écran. */
-  boucle(onde, (dt, t) => {
+  /* Les pastilles amènent au palier choisi (au milieu de son arrêt). */
+  pastilles.forEach((b, i) => b.addEventListener('click', () => {
+    if (!st) return;
+    const y = st.start + (st.end - st.start) * ((i + .6) / P.length);
+    window.scrollTo({ top: y, behavior: 'smooth' });
+  }));
+  /* La lymphe circule toute seule, plus vite au palier de la lymphe ; l'onde respire autour du doigt. */
+  boucle(svg, (dt, t) => {
+    const vite = cs.k === 1 ? 2.6 : 1;
+    gouttes.forEach((d) => {
+      const x = ((d.x0 + t * d.vit * vite) % 1040) - 20;
+      d.c.setAttribute('cx', x.toFixed(1));
+      d.c.setAttribute('cy', yTrait(d.v, x).toFixed(1));
+    });
     const u = (t % 1.8) / 1.8;
-    onde.setAttribute('r', (42 + u * 46).toFixed(1));
+    onde.setAttribute('r', (46 + u * 50).toFixed(1));
     onde.style.opacity = (0.6 * (1 - u)).toFixed(2);
   });
 }
 
 /* ---------- Petites animations de l'accueil ---------- */
+/* Rangées qui glissent au doigt : atteignables au clavier seulement quand elles débordent. */
+function defileDoigt() {
+  const zones = $$('[data-defile-doigt]');
+  const regler = () => zones.forEach((z) => {
+    const deborde = z.scrollWidth > z.clientWidth + 2;
+    if (deborde) { z.setAttribute('tabindex', '0'); z.setAttribute('role', 'region'); }
+    else { z.removeAttribute('tabindex'); z.removeAttribute('role'); }
+  });
+  regler();
+  addEventListener('resize', regler, { passive: true });
+}
+function ondes() {
+  const svg = $('.ondes');
+  if (!svg) return;
+  const cercles = $$('circle', svg);
+  boucle(svg, (dt, t) => cercles.forEach((c, i) => {
+    const u = ((t * .14 + i / cercles.length) % 1);
+    c.setAttribute('r', (200 + u * 300).toFixed(1));
+    c.style.opacity = (Math.sin(u * Math.PI) * .75).toFixed(3);
+  }));
+  const trait = $('.indice-trait');
+  if (trait) boucle(trait, (dt, t) => { const u = (t % 2.2) / 2.2; trait.style.transform = `scaleY(${Math.sin(u * Math.PI).toFixed(3)})`; trait.style.transformOrigin = u < .5 ? '50% 0' : '50% 100%'; });
+}
 function respire() {
   const img = $('.ouverture-photo img');
   if (!img) return;
@@ -175,6 +222,7 @@ pages.push(function filtres() {
   const boutons = $$('button[data-envie]');
   if (!boutons.length) return;
   const fiches = $$('.fiche-soin'), nombre = $('.filtres-nombre'), modele = nombre?.dataset.nombreModele || '{n} soins';
+  const entrees = Object.fromEntries($$('[data-sommaire]').map((li) => [li.dataset.sommaire, li]));
   const appliquer = (envie, anime = true) => {
     boutons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.envie === envie)));
     let n = 0;
@@ -183,6 +231,7 @@ pages.push(function filtres() {
       if (garde) n++;
       const etait = !f.classList.contains('filtre-masque');
       f.classList.toggle('filtre-masque', !garde);
+      if (entrees[f.id]) entrees[f.id].hidden = !garde;
       if (garde && !etait && anime) { f.classList.add('filtre-entre'); requestAnimationFrame(() => requestAnimationFrame(() => f.classList.remove('filtre-entre'))); }
     });
     if (nombre) nombre.textContent = modele.replace('{n}', n);
@@ -192,6 +241,14 @@ pages.push(function filtres() {
     ST()?.refresh();
   };
   boutons.forEach((b) => b.addEventListener('click', () => appliquer(b.dataset.envie)));
+  /* Le sommaire suit la lecture. */
+  const liens = Object.fromEntries(Object.entries(entrees).map(([id, li]) => [id, $('a', li)]));
+  const io = new IntersectionObserver((vus) => vus.forEach((v) => {
+    if (!v.isIntersecting) return;
+    Object.values(liens).forEach((a) => a.removeAttribute('aria-current'));
+    liens[v.target.id]?.setAttribute('aria-current', 'true');
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  fiches.forEach((f) => io.observe(f));
   const depart = new URLSearchParams(location.search).get('envie');
   if (depart && boutons.some((b) => b.dataset.envie === depart)) appliquer(depart, false);
 });
@@ -272,7 +329,9 @@ pages.push(function gestes() {
 demarrer({
   preparer() {
     coupe();
+    ondes();
     respire();
+    defileDoigt();
     signature();
     economie();
     trajet();
@@ -286,8 +345,8 @@ demarrer({
       .fromTo('.ouverture-plume', { attr: { width: 0 } }, { attr: { width: 1710 }, duration: .75, ease: 'power1.inOut' }, .45)
       .fromTo('.ouverture-ligne', { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: .4 }, .8)
       .to('.ouverture-ligne', { opacity: 0, duration: .25 }, 1.15);
-    versObjet(tl, { a: 1.1 });
-    introPage(tl, 1.65);
+    versObjet(tl, { a: 1.0 });
+    introPage(tl, 1.4);
     return tl;
   },
   etatFinal() {
