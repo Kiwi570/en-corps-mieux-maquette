@@ -1,0 +1,243 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Réserver",
+    "appeler": "Appeler",
+    "sommaire": "Sommaire",
+    "confort": "Suivre Hélène",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : les formulaires n'envoient rien.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Massages bien-être et réflexologie",
+    "mentions": "Mentions légales : à compléter",
+    "confidentialite": "Politique de confidentialité : à compléter",
+    "nouvelOnglet": "(nouvel onglet)",
+    "calendly": "Réserver en ligne",
+    "surRdv": "Sur rendez-vous, au Spring Studio"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "En Corps Mieux by Ln : massages bien-être et réflexologie à Lacroix-Falgarde",
+      "description": "Kobido, madérothérapie, drainage lymphatique, pressothérapie JOLT, Deep Tissue, shiatsu et réflexologie plantaire, par Hélène, au Spring Studio de Lacroix-Falgarde, près de Toulouse.",
+      "nav": "Accueil",
+      "partageAlt": "Hélène au travail, et le titre « Chaque soin a sa profondeur »",
+      "accroche": "Chaque soin a sa profondeur"
+    },
+    "soins": {
+      "titre": "Les soins : sept massages bien-être et la réflexologie, En Corps Mieux by Ln",
+      "description": "Kobido, madérothérapie, drainage lymphatique, pressothérapie JOLT, Deep Tissue, shiatsu et réflexologie plantaire : déroulé, durée, prix et précautions.",
+      "nav": "Les soins",
+      "partageAlt": "Les sept soins d'En Corps Mieux by Ln",
+      "accroche": "Sept soins, une même attention"
+    },
+    "tarifs": {
+      "titre": "Tarifs, cartes de séances et bon cadeau, En Corps Mieux by Ln",
+      "description": "Tous les tarifs des soins d'Hélène, de 35 € à 120 €, les cartes de séances et le bon cadeau.",
+      "nav": "Tarifs et cartes",
+      "partageAlt": "Tarifs d'En Corps Mieux by Ln, de 35 € à 120 €",
+      "accroche": "De 35 € à 120 €"
+    },
+    "helene": {
+      "titre": "Hélène et le Spring Studio, En Corps Mieux by Ln",
+      "description": "Hélène, praticienne en massages bien-être et réflexologie depuis plus de 20 ans, reçoit au Spring Studio de Lacroix-Falgarde.",
+      "nav": "Hélène",
+      "partageAlt": "Portrait d'Hélène, praticienne",
+      "accroche": "Plus de 20 ans de gestes"
+    },
+    "contact": {
+      "titre": "Contact et réservation, En Corps Mieux by Ln",
+      "description": "Réserver une séance en ligne ou par téléphone au 06 64 00 54 86, au Spring Studio, 9 avenue de Falgarde, Lacroix-Falgarde.",
+      "nav": "Contact",
+      "partageAlt": "Contact et réservation d'En Corps Mieux by Ln",
+      "accroche": "Prendre rendez-vous"
+    },
+    "404": {
+      "titre": "Page introuvable, En Corps Mieux by Ln",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "titre1": "Chaque soin",
+      "titre2": "a sa profondeur.",
+      "texte": "Massages bien-être et réflexologie à Lacroix-Falgarde, près de Toulouse. Hélène adapte chaque geste à votre corps, depuis plus de 20 ans.",
+      "action": "Réserver une séance",
+      "info": "7 soins · de 30 min à 1 h 30 · dès 35 €",
+      "alt": "Hélène, debout, masse le mollet d'une cliente allongée"
+    },
+    "coupe": {
+      "titre": "De la peau au muscle",
+      "texte": "Sept soins, cinq profondeurs : du geste qui effleure le visage à celui qui travaille le muscle.",
+      "profondeur": "Profondeur",
+      "pression": "Pression",
+      "reserver": "Réserver ce soin",
+      "fiche": "La fiche",
+      "rituel": "Ensemble, le Rituel Légèreté : 1 h 30, 120 €",
+      "couches": {
+        "peau": "Peau",
+        "lymphe": "Lymphe",
+        "tissus": "Tissus profonds",
+        "fascia": "Fascia",
+        "muscle": "Muscle"
+      },
+      "palier": "Palier {n} sur 5"
+    },
+    "helene": {
+      "titre": "Vingt ans de gestes, une seule écoute",
+      "texte": "Titulaire d'un CAP Esthétique, Hélène s'est formée au massage et à la réflexologie, et explore depuis plus de 20 ans différentes approches du toucher. Sa conviction : l'équilibre et la circulation sont les fondements du bon fonctionnement du corps.",
+      "texte2": "Chaque séance part de vos besoins et de vos ressentis, pour relâcher les tensions et retrouver vos sensations.",
+      "annees": "ans d'expérience",
+      "cap": "CAP Esthétique",
+      "lien": "Découvrir Hélène et le studio",
+      "alt": "Hélène, souriante, assise au Spring Studio",
+      "signature": "Hélène"
+    },
+    "cartes": {
+      "titre": "Revenir, à meilleur prix",
+      "texte": "Pour une cure ou un entretien, les cartes de séances allègent la note.",
+      "economie": "d'économie",
+      "lien": "Tous les tarifs",
+      "avant": "au lieu de"
+    },
+    "studio": {
+      "titre": "Au Spring Studio, à Lacroix-Falgarde",
+      "texte": "Les séances ont lieu sur rendez-vous au Spring Studio, 9 avenue de Falgarde, au sud de Toulouse. Une salle calme, du linge blanc, la lumière du jour.",
+      "lien": "Itinéraire et contact",
+      "alt": "La salle de soin du Spring Studio : table de massage, linge plié, plante et bougies",
+      "toulouse": "Toulouse",
+      "lacroix": "Lacroix-Falgarde",
+      "garonne": "Garonne",
+      "carte": "Plan simplifié : Lacroix-Falgarde, au sud de Toulouse"
+    },
+    "avis": {
+      "titre": "Ce qu'on en dit",
+      "citation": "« … Hélène a des mains en or … »",
+      "auteur": "Une cliente, après un shiatsu",
+      "texte": "Elle souligne l'attention d'Hélène aux réactions du corps, son adaptation à chaque problème, et recommande le shiatsu comme idée de cadeau."
+    },
+    "cadeau": {
+      "titre": "Offrir un soin",
+      "texte": "Le bon cadeau se demande simplement à Hélène : envoyé par e-mail ou en carte cartonnée, valable un an, sur rendez-vous.",
+      "action": "Demander un bon cadeau",
+      "alt": "Le bon cadeau d'En Corps Mieux : carte crème et dorée « Soin offert »"
+    },
+    "fin": {
+      "titre": "Votre prochaine séance commence ici.",
+      "texte": "Réservez en ligne en quelques clics, ou appelez Hélène pour choisir le soin qui vous convient.",
+      "alt": "Les mains d'Hélène pressent la voûte plantaire, en réflexologie"
+    }
+  },
+  "soins": {
+    "titre1": "Sept soins,",
+    "titre2": "une même attention.",
+    "texte": "Du visage aux pieds, du geste le plus doux au travail du muscle : chaque soin s'adapte à votre sensibilité, après un échange avec Hélène.",
+    "info": "De 30 min à 1 h 30 · de 35 € à 120 €",
+    "filtres": "Filtrer les soins par envie",
+    "nombre": "{n} soins",
+    "zone": "Zone",
+    "deroule": "Le déroulé",
+    "precautions": "Précautions",
+    "precautionsVide": "En cas de doute sur votre santé, parlez-en à Hélène avant votre rendez-vous.",
+    "carte": "Carte",
+    "reserver": "Réserver",
+    "jolt": "Les chambres du pantalon JOLT se gonflent l'une après l'autre, des pieds vers les hanches.",
+    "fin": "Pas sûr du soin qu'il vous faut ? Hélène vous conseille au téléphone.",
+    "altBande1": "Kobido : le visage d'une cliente entre les mains d'Hélène",
+    "altBande2": "Madérothérapie : la coupe suédoise en bois",
+    "altBande3": "Réflexologie : Hélène soutient le pied"
+  },
+  "tarifs": {
+    "titre": "Tarifs et cartes",
+    "de": "De",
+    "a": "à",
+    "texte": "Chaque prix comprend l'échange avec Hélène et le soin, adapté à vous. Les cartes de séances font baisser la note des cures et de l'entretien.",
+    "info": "Réservation en ligne ou au 06 64 00 54 86",
+    "tableau": "Les soins, un par un",
+    "soin": "Soin",
+    "formule": "Formule",
+    "duree": "Durée",
+    "prix": "Prix",
+    "cartes": "Les cartes de séances",
+    "cartesTexte": "Payées en une fois, utilisées au fil des séances.",
+    "cadeauTitre": "Le bon cadeau",
+    "cadeauTexte": "Disponible sur simple demande, par e-mail ou en carte cartonnée. Valable un an, sur rendez-vous, pour le soin de votre choix.",
+    "cadeauAgrandir": "Voir le bon cadeau en grand",
+    "cadeauAction": "Demander un bon cadeau",
+    "finTitre": "Offrir une séance ?",
+    "finTexte": "Un mot à Hélène, et le bon part par e-mail ou dans une carte cartonnée.",
+    "altHuile": "Un filet d'huile ambrée coule sur un linge de lin naturel",
+    "altPied": "Les mains d'Hélène pressent la voûte plantaire, en réflexologie"
+  },
+  "helene": {
+    "titre": "Hélène",
+    "sous": "Praticienne en massages bien-être et réflexologie",
+    "texte": "Plus de 20 ans à explorer les approches du toucher, du Japon à la Colombie, pour une conviction simple : un corps va mieux quand tout y circule.",
+    "info": "Plus de 20 ans d'expérience · CAP Esthétique",
+    "action": "Réserver une séance",
+    "alt": "Portrait d'Hélène, souriante, assise au Spring Studio",
+    "facon": "Sa façon de travailler",
+    "etape1": "L'échange",
+    "etape1Texte": "Avant la première séance, vos attentes, votre activité, vos zones de tension et les éventuelles contre-indications.",
+    "etape2": "Le soin ajusté",
+    "etape2Texte": "Le geste suit votre sensibilité : la pression s'ajuste pendant la séance, jamais pour faire mal.",
+    "etape3": "L'après",
+    "etape3Texte": "S'hydrater, marcher un peu, écouter ses sensations : Hélène vous donne les conseils du soin reçu.",
+    "parcoursTitre": "Un parcours, des formations",
+    "parcoursTexte": "Un CAP Esthétique, puis de nombreuses formations en massage et en réflexologie. Aujourd'hui, sept soins : le Kobido japonais, la madérothérapie colombienne, le drainage selon Vodder et Renata, la pressothérapie JOLT, le Deep Tissue, le Zen Shiatsu et la réflexologie plantaire.",
+    "studioTitre": "Le Spring Studio",
+    "studioTexte": "Hélène reçoit au Spring Studio, 9 avenue de Falgarde, à Lacroix-Falgarde : une salle lumineuse, une table de massage, du linge blanc, et ses outils en bois.",
+    "altStudio": "La salle de soin du Spring Studio",
+    "altOutils": "Les outils en bois de la madérothérapie devant une lampe de sel",
+    "gestesTitre": "Ses gestes",
+    "gestesTexte": "Le bois, les mains, la chaleur de l'armoise.",
+    "finTitre": "Le soin qui vous ressemble",
+    "finTexte": "Parcourez les sept soins, leurs déroulés et leurs prix."
+  },
+  "contact": {
+    "titre": "Prendre rendez-vous",
+    "texte": "Réservez en ligne votre créneau, ou appelez Hélène pour en parler d'abord.",
+    "telephone": "Téléphone",
+    "email": "E-mail",
+    "adresse": "Adresse",
+    "action": "Réserver en ligne",
+    "itineraire": "Ouvrir l'itinéraire",
+    "carte": "Plan simplifié : Lacroix-Falgarde, au sud de Toulouse, sur la rive de l'Ariège",
+    "reserverTitre": "Deux façons de réserver",
+    "calendlyTitre": "En ligne, tout de suite",
+    "calendlyTexte": "Le calendrier d'Hélène montre ses créneaux libres : choisissez le vôtre, en quelques clics.",
+    "formTitre": "Ou laissez un message",
+    "formTexte": "Pour un conseil, un bon cadeau ou une question avant de réserver.",
+    "nom": "Nom et prénom",
+    "email2": "E-mail",
+    "tel": "Téléphone (facultatif)",
+    "soin": "Le soin qui vous intéresse",
+    "soinAutre": "Je ne sais pas encore",
+    "cadeau": "Un bon cadeau",
+    "message": "Votre message",
+    "donnees": "Vos coordonnées ne servent qu'à vous répondre. Politique de confidentialité : à compléter.",
+    "envoyer": "Envoyer le message",
+    "avantTitre": "Avant la séance",
+    "avant1": "Venez en tenue confortable : le shiatsu et la réflexologie se reçoivent habillé.",
+    "avant2": "Pour la madérothérapie, un string jetable est fourni ; vous pouvez aussi apporter le vôtre.",
+    "avant3": "Les massages se font à l'huile biologique, sauf le shiatsu.",
+    "avant4": "Après la séance, buvez normalement et accordez-vous un peu de calme.",
+    "alt": "Les mains d'Hélène travaillent la jambe, sur la serviette blanche",
+    "suivre": "Suivre Hélène",
+    "suivreTexte": "Les nouvelles du studio et les gestes du moment, sur Instagram et Facebook."
+  },
+  "introuvable": {
+    "titre": "Ce chemin ne mène à aucun soin.",
+    "texte": "La page demandée n'existe pas ou plus. Les sept soins, eux, vous attendent.",
+    "retour": "Revenir à l'accueil",
+    "alt": "Une serviette de lin pliée et un brin d'armoise sur du bois clair"
+  }
+}

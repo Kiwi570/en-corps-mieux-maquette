@@ -1,0 +1,18 @@
+{
+ "id": "20261214-212319-standard-cible-partiel",
+ "date": "2026-12-14T20:26:04.839Z",
+ "date_locale": "2026-12-14T21:26:04+01:00",
+ "niveau": "standard",
+ "pages": "/,/contact,/tarifs,/helene",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "mouvement"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 11,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

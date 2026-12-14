@@ -1,0 +1,7 @@
+{
+  "siteActuel": "www.en-corps-mieux-by-ln.fr",
+  "pagesTypes": ["/", "/soins", "/tarifs", "/helene", "/contact"],
+  "effets": ["coupe", "respire", "signature", "economie", "trajet", "enveloppe", "bande-soins", "jolt", "prix-geant", "etapes", "gestes", "carte-contact"],
+  "lieuxReels": ["Lacroix-Falgarde", "Toulouse"],
+  "momentGestes": []
+}

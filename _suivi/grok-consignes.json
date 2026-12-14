@@ -1,0 +1,49 @@
+{
+  "client": "En Corps Mieux by LN",
+  "activite": "bien-être",
+  "direction": "A · De la peau au muscle",
+  "date": "2026-12-14T19:41:35.901Z",
+  "images": [
+    {
+      "nom": "grok/huile-lin",
+      "fichier": "huile-lin.jpg",
+      "page": "Accueil",
+      "emplacement": "page Tarifs, ouverture (à droite du titre)",
+      "role": "ouverture",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "paysage qui dérive"
+      ],
+      "consigne": "A slow thin ribbon of amber organic massage oil pouring from a small glass bottle onto folded natural linen, close still life, warm side light, shallow depth of field, olive and clay tones, no hands, no room visible. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, warm, natural, unhurried wellness practice; olive green and clay tones, natural linen, light wood mood, palette of deep olive green #4B5A36, warm clay beige #F1E7DA, ochre #D4A85A, terracotta #B4593F, soft warm side light from a window, late morning, gentle shadows, tactile natural linen, light wood, amber organic oil, dried mugwort, set in no room visible: close still life on a linen or wooden surface on any, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No room visible: close still life on a linen or wooden surface landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/linge-armoise",
+      "fichier": "linge-armoise.jpg",
+      "page": "Accueil",
+      "emplacement": "Accueil, fond de la section avis et bon cadeau",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Folded natural linen towels on light wood, a few sprigs of dried mugwort and a small ceramic bowl of amber oil on the right third, calm empty space of warm clay colour on the left, soft morning side light, no room visible, no hands. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Soft natural documentary photography, calm, warm, natural, unhurried wellness practice; olive green and clay tones, natural linen, light wood mood, palette of deep olive green #4B5A36, warm clay beige #F1E7DA, ochre #D4A85A, terracotta #B4593F, soft warm side light from a window, late morning, gentle shadows, tactile natural linen, light wood, amber organic oil, dried mugwort, set in no room visible: close still life on a linen or wooden surface on any, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/rouleau-lin",
+      "fichier": "rouleau-lin.jpg",
+      "page": "Accueil",
+      "emplacement": "page 404, en tête",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A single folded natural linen towel with one sprig of dried mugwort on pale wood, lots of calm empty space, warm soft light, minimal still life, no hands, no room visible. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Soft natural documentary photography, calm, warm, natural, unhurried wellness practice; olive green and clay tones, natural linen, light wood mood, palette of deep olive green #4B5A36, warm clay beige #F1E7DA, ochre #D4A85A, terracotta #B4593F, soft warm side light from a window, late morning, gentle shadows, tactile natural linen, light wood, amber organic oil, dried mugwort, set in no room visible: close still life on a linen or wooden surface on any, gentle mist, fine film grain, calm and hopeful, realistic. No religious or spiritual symbols (no buddha, no mandala, no incense, no dreamcatcher), no violet or neon light, no therapy session, no face, no extra hands, no power lines, no pylons. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

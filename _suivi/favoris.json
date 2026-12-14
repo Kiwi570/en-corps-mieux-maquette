@@ -1,0 +1,488 @@
+{
+ "explication": "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures, avec le moment de chaque accueil (ce que le visiteur y voit ou y essaie). Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin, et un moment à soi.",
+ "activite": [
+  "bien-être"
+ ],
+ "metier": "massage réflexologie",
+ "besoin": [],
+ "ton": [
+  "doux"
+ ],
+ "univers": [],
+ "ambiance": [],
+ "concept": [],
+ "depot": "en-corps-mieux-maquette",
+ "favorites_dans_la_bibliotheque": 22,
+ "favorites": [
+  {
+   "rang": 1,
+   "maquette": "fit-tri-maquette",
+   "client": "coach de triathlon diplômé (Michael Lecuivre, « Coach Mika ») : plans d'entraînement à distance, coaching 1-to-1, stages dans les Pyrénées, club FIT-TRI-TEAM, outils gratuits et blog",
+   "metier": "coach de triathlon",
+   "pourquoi": "Coach de triathlon : gris clair, bleu nuit et vert citron, capitales condensées, un seul système sur les douze pages, outils utiles.",
+   "proche": [
+    "activité proche"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 82,
+   "en_ligne": "https://fit-tri-maquette.vercel.app",
+   "moment": {
+    "nom": "Le curseur du volume",
+    "famille": "outil-utile",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur règle le nombre d'heures d'entraînement qu'il vise par semaine.",
+    "comprend": "Il comprend laquelle des trois formules lui convient (Team, Squad, 1-to-1), avec son prix.",
+    "ensuite": "Il peut ensuite choisir cette formule.",
+    "mecanique": "curseur qui allume la carte de prix conseillée, sans scène",
+    "images": [
+     "moments/fit-tri-maquette/band-nuit-1.jpg"
+    ],
+    "fiche": "sections/fit-tri-maquette/band-nuit.json",
+    "video": null
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "fit-tri-maquette/hero",
+     "note_section": 4,
+     "titre": "Des plans fondés sur la science, un coach qui vous connaît",
+     "capture": "medias/fit-tri-maquette/hero-p1440.jpg",
+     "video": "medias/fit-tri-maquette/hero-p720.mp4",
+     "fiche": "sections/fit-tri-maquette/hero.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "tarifs",
+     "id": "fit-tri-maquette/band-nuit",
+     "note_section": 4,
+     "titre": "Les formulesTrois niveaux d’accompagnement, un même sérieux",
+     "capture": "medias/fit-tri-maquette/band-nuit-p1440.jpg",
+     "video": null,
+     "fiche": "sections/fit-tri-maquette/band-nuit.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app"
+    },
+    {
+     "page": "club",
+     "role": "ouverture",
+     "id": "fit-tri-maquette/club-page-intro",
+     "note_section": 4,
+     "titre": "Faites partie d’une équipe",
+     "capture": "medias/fit-tri-maquette/club-page-intro-p1440.jpg",
+     "video": "medias/fit-tri-maquette/club-page-intro-p720.mp4",
+     "fiche": "sections/fit-tri-maquette/club-page-intro.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app/club"
+    },
+    {
+     "page": "coaching",
+     "role": "tarifs",
+     "id": "fit-tri-maquette/coaching-section-2",
+     "note_section": 4,
+     "titre": "Les trois formulesChoisissez votre rythme",
+     "capture": "medias/fit-tri-maquette/coaching-section-2-p1440.jpg",
+     "video": null,
+     "fiche": "sections/fit-tri-maquette/coaching-section-2.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app/coaching"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "fit-tri-maquette/hero",
+     "note_section": 4,
+     "titre": "Des plans fondés sur la science, un coach qui vous connaît",
+     "capture": "medias/fit-tri-maquette/hero-p1440.jpg",
+     "video": "medias/fit-tri-maquette/hero-p720.mp4",
+     "fiche": "sections/fit-tri-maquette/hero.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/fit-tri-maquette/band-nuit-1.jpg",
+     "legende": "le moment · 1/1"
+    },
+    {
+     "page": "club",
+     "role": "ouverture",
+     "id": "fit-tri-maquette/club-page-intro",
+     "note_section": 4,
+     "titre": "Faites partie d’une équipe",
+     "capture": "medias/fit-tri-maquette/club-page-intro-p1440.jpg",
+     "video": "medias/fit-tri-maquette/club-page-intro-p720.mp4",
+     "fiche": "sections/fit-tri-maquette/club-page-intro.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app/club"
+    },
+    {
+     "page": "coaching",
+     "role": "tarifs",
+     "id": "fit-tri-maquette/coaching-section-2",
+     "note_section": 4,
+     "titre": "Les trois formulesChoisissez votre rythme",
+     "capture": "medias/fit-tri-maquette/coaching-section-2-p1440.jpg",
+     "video": null,
+     "fiche": "sections/fit-tri-maquette/coaching-section-2.json",
+     "en_ligne": "https://fit-tri-maquette.vercel.app/coaching"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "maquette": "efficience-triathlon-maquette",
+   "client": "coach de triathlon, tests d'effort lactate et stages",
+   "metier": "coach de triathlon",
+   "pourquoi": "Coach de triathlon : bleu nuit et orange, capitales, chiffres de course.",
+   "proche": [
+    "activité proche"
+   ],
+   "lumiere": "sombre",
+   "note_maquette": 88,
+   "en_ligne": "https://efficience-triathlon-maquette.vercel.app",
+   "moment": {
+    "nom": "La courbe de lactate",
+    "famille": "outil-utile",
+    "famille_2": null,
+    "forme": "main",
+    "voit": "Le visiteur déplace un curseur le long de la courbe de lactate : le point passe d'une zone d'intensité à l'autre.",
+    "comprend": "Il comprend la méthode du coach : cinq zones, deux seuils, et ce que chaque zone demande au corps.",
+    "ensuite": "Il peut ensuite voir le protocole de test, palier par palier.",
+    "mecanique": "graphique SVG, curseur qui met à jour trois lectures et une phrase ; module courbe-interactive",
+    "images": [
+     "moments/efficience-triathlon-maquette/science-1.jpg",
+     "moments/efficience-triathlon-maquette/science-2.jpg"
+    ],
+    "fiche": "sections/efficience-triathlon-maquette/science.json",
+    "video": "medias/efficience-triathlon-maquette/science-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "efficience-triathlon-maquette/top",
+     "note_section": 4,
+     "titre": "Héros vidéo sous ondes",
+     "capture": "medias/efficience-triathlon-maquette/top-p1440.jpg",
+     "video": "medias/efficience-triathlon-maquette/top-p720.mp4",
+     "fiche": "sections/efficience-triathlon-maquette/top.json",
+     "en_ligne": "https://efficience-triathlon-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "outil-interactif",
+     "id": "efficience-triathlon-maquette/science",
+     "note_section": 5,
+     "titre": "Courbe interactive à curseur",
+     "capture": "medias/efficience-triathlon-maquette/science-p1440.jpg",
+     "video": "medias/efficience-triathlon-maquette/science-p720.mp4",
+     "fiche": "sections/efficience-triathlon-maquette/science.json",
+     "en_ligne": "https://efficience-triathlon-maquette.vercel.app"
+    },
+    {
+     "page": "stage-triathlon-montagne",
+     "role": "ouverture",
+     "id": "efficience-triathlon-maquette/stage-triathlon-montagne-top",
+     "note_section": 4,
+     "titre": "Héros à profil d'altitude",
+     "capture": "medias/efficience-triathlon-maquette/stage-triathlon-montagne-top-p1440.jpg",
+     "video": "medias/efficience-triathlon-maquette/stage-triathlon-montagne-top-p720.mp4",
+     "fiche": "sections/efficience-triathlon-maquette/stage-triathlon-montagne-top.json",
+     "en_ligne": "https://efficience-triathlon-maquette.vercel.app/stage-triathlon-montagne"
+    },
+    {
+     "page": "test-effort",
+     "role": "étapes",
+     "id": "efficience-triathlon-maquette/test-effort-protocole",
+     "note_section": 4,
+     "titre": "Protocole épinglé palier par palier",
+     "capture": "medias/efficience-triathlon-maquette/test-effort-protocole-p1440.jpg",
+     "video": "medias/efficience-triathlon-maquette/test-effort-protocole-p720.mp4",
+     "fiche": "sections/efficience-triathlon-maquette/test-effort-protocole.json",
+     "en_ligne": "https://efficience-triathlon-maquette.vercel.app/test-effort"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "efficience-triathlon-maquette/top",
+     "note_section": 4,
+     "titre": "Héros vidéo sous ondes",
+     "capture": "medias/efficience-triathlon-maquette/top-p1440.jpg",
+     "video": "medias/efficience-triathlon-maquette/top-p720.mp4",
+     "fiche": "sections/efficience-triathlon-maquette/top.json",
+     "en_ligne": "https://efficience-triathlon-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/efficience-triathlon-maquette/science-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/efficience-triathlon-maquette/science-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "stage-triathlon-montagne",
+     "role": "ouverture",
+     "id": "efficience-triathlon-maquette/stage-triathlon-montagne-top",
+     "note_section": 4,
+     "titre": "Héros à profil d'altitude",
+     "capture": "medias/efficience-triathlon-maquette/stage-triathlon-montagne-top-p1440.jpg",
+     "video": "medias/efficience-triathlon-maquette/stage-triathlon-montagne-top-p720.mp4",
+     "fiche": "sections/efficience-triathlon-maquette/stage-triathlon-montagne-top.json",
+     "en_ligne": "https://efficience-triathlon-maquette.vercel.app/stage-triathlon-montagne"
+    },
+    {
+     "page": "test-effort",
+     "role": "étapes",
+     "id": "efficience-triathlon-maquette/test-effort-protocole",
+     "note_section": 4,
+     "titre": "Protocole épinglé palier par palier",
+     "capture": "medias/efficience-triathlon-maquette/test-effort-protocole-p1440.jpg",
+     "video": "medias/efficience-triathlon-maquette/test-effort-protocole-p720.mp4",
+     "fiche": "sections/efficience-triathlon-maquette/test-effort-protocole.json",
+     "en_ligne": "https://efficience-triathlon-maquette.vercel.app/test-effort"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "maquette": "les-plus-hautes-eaux-maquette",
+   "client": "compagnie de théâtre gestuel et clown pour tous publics, tournée dans le Grand Ouest",
+   "metier": "compagnie de théâtre",
+   "pourquoi": "Compagnie de théâtre : nuit bleue, photos bichromes qui reprennent couleur sous une nappe d'eau WebGL, échelle de crue.",
+   "proche": [],
+   "lumiere": "sombre",
+   "note_maquette": 90,
+   "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app",
+   "moment": {
+    "nom": "La montée des eaux",
+    "famille": "matiere-vivante",
+    "famille_2": null,
+    "forme": "defilement-et-main",
+    "voit": "Le visiteur fait monter une nappe d'eau sur une photo de scène en deux tons : l'eau lui rend ses couleurs, et un clic fait des ronds.",
+    "comprend": "Il comprend le nom de la compagnie, tiré de la crue de 1910 (8,62 m).",
+    "ensuite": "Il peut ensuite voir la prochaine représentation, affichée en carte.",
+    "mecanique": "nappe d'eau WebGL (OGL) avec caustiques, liée au défilement, repli CSS ; module revelation-a-l-encre",
+    "images": [
+     "moments/les-plus-hautes-eaux-maquette/haut-1.jpg",
+     "moments/les-plus-hautes-eaux-maquette/haut-2.jpg"
+    ],
+    "fiche": "sections/les-plus-hautes-eaux-maquette/haut.json",
+    "video": "medias/les-plus-hautes-eaux-maquette/haut-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "les-plus-hautes-eaux-maquette/haut",
+     "note_section": 5,
+     "titre": "Héros sous la montée des eaux",
+     "capture": "medias/les-plus-hautes-eaux-maquette/haut-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/haut-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/haut.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "les-plus-hautes-eaux-maquette/crue-1910",
+     "note_section": 4,
+     "titre": "L'origine du nom, 1910",
+     "capture": "medias/les-plus-hautes-eaux-maquette/crue-1910-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/crue-1910-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/crue-1910.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app"
+    },
+    {
+     "page": "spectacles/carnet-de-routes",
+     "role": "ouverture",
+     "id": "les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero",
+     "note_section": 4,
+     "titre": "Tête de fiche spectacle",
+     "capture": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/spectacles/carnet-de-routes"
+    },
+    {
+     "page": "agenda",
+     "role": "agenda",
+     "id": "les-plus-hautes-eaux-maquette/agenda-t-venir",
+     "note_section": 4,
+     "titre": "Prochaines représentations",
+     "capture": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/agenda-t-venir.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/agenda"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "les-plus-hautes-eaux-maquette/crue-1910",
+     "note_section": 4,
+     "titre": "L'origine du nom, 1910",
+     "capture": "medias/les-plus-hautes-eaux-maquette/crue-1910-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/crue-1910-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/crue-1910.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/les-plus-hautes-eaux-maquette/haut-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/les-plus-hautes-eaux-maquette/haut-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "spectacles/carnet-de-routes",
+     "role": "ouverture",
+     "id": "les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero",
+     "note_section": 4,
+     "titre": "Tête de fiche spectacle",
+     "capture": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/spectacles-carnet-de-routes-f-hero.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/spectacles/carnet-de-routes"
+    },
+    {
+     "page": "agenda",
+     "role": "agenda",
+     "id": "les-plus-hautes-eaux-maquette/agenda-t-venir",
+     "note_section": 4,
+     "titre": "Prochaines représentations",
+     "capture": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p1440.jpg",
+     "video": "medias/les-plus-hautes-eaux-maquette/agenda-t-venir-p720.mp4",
+     "fiche": "sections/les-plus-hautes-eaux-maquette/agenda-t-venir.json",
+     "en_ligne": "https://les-plus-hautes-eaux-maquette.vercel.app/agenda"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "maquette": "depannage-60-maquette",
+   "client": "dépannage plomberie et électricité, rénovation, autour de Longueil-Sainte-Marie (Oise)",
+   "metier": "plombier électricien dépanneur",
+   "pourquoi": "Plombier électricien : clair, bleu et jaune, prix visibles, grandes photos, estimation.",
+   "proche": [],
+   "lumiere": "mixte",
+   "note_maquette": 87,
+   "en_ligne": "https://depannage-60-maquette.vercel.app",
+   "moment": {
+    "nom": "Derrière le mur, deux réseaux",
+    "famille": "derriere-dessous",
+    "famille_2": null,
+    "forme": "defilement",
+    "voit": "Le visiteur fait se fissurer le mur en défilant : il laisse voir l'eau et l'électricité en schéma.",
+    "comprend": "Il comprend ce qui passe derrière ses murs, et ce que coûte chaque intervention : chaque appareil du schéma porte son prix.",
+    "ensuite": "Il peut ensuite appeler ou demander son estimation.",
+    "mecanique": "section épinglée, mur découpé en morceaux masqués, schéma SVG dont les traits se dessinent",
+    "images": [
+     "moments/depannage-60-maquette/reseaux-1.jpg",
+     "moments/depannage-60-maquette/reseaux-2.jpg"
+    ],
+    "fiche": "sections/depannage-60-maquette/reseaux.json",
+    "video": "medias/depannage-60-maquette/reseaux-p720.mp4"
+   },
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "depannage-60-maquette/debut",
+     "note_section": 5,
+     "titre": "Fuite, panne, WC bouché ? On s’en occupe.",
+     "capture": "medias/depannage-60-maquette/debut-p1440.jpg",
+     "video": "medias/depannage-60-maquette/debut-p720.mp4",
+     "fiche": "sections/depannage-60-maquette/debut.json",
+     "en_ligne": "https://depannage-60-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "outil-interactif",
+     "id": "depannage-60-maquette/probleme",
+     "note_section": 5,
+     "titre": "Rallumez la lumière sur votre panne.",
+     "capture": "medias/depannage-60-maquette/probleme-p1440.jpg",
+     "video": "medias/depannage-60-maquette/probleme-p720.mp4",
+     "fiche": "sections/depannage-60-maquette/probleme.json",
+     "en_ligne": "https://depannage-60-maquette.vercel.app"
+    },
+    {
+     "page": "prestations",
+     "role": "ouverture",
+     "id": "depannage-60-maquette/prestations-tarifs",
+     "note_section": 4,
+     "titre": "69 prestations,tarifs en clair.",
+     "capture": "medias/depannage-60-maquette/prestations-tarifs-p1440.jpg",
+     "video": null,
+     "fiche": "sections/depannage-60-maquette/prestations-tarifs.json",
+     "en_ligne": "https://depannage-60-maquette.vercel.app/prestations"
+    },
+    {
+     "page": "decrivez-votre-besoin",
+     "role": "outil-interactif",
+     "id": "depannage-60-maquette/decrivez-votre-besoin-questionnaire",
+     "note_section": 5,
+     "titre": "Qu’est-ce qui ne va pas ?",
+     "capture": "medias/depannage-60-maquette/decrivez-votre-besoin-questionnaire-p1440.jpg",
+     "video": "medias/depannage-60-maquette/decrivez-votre-besoin-questionnaire-p720.mp4",
+     "fiche": "sections/depannage-60-maquette/decrivez-votre-besoin-questionnaire.json",
+     "en_ligne": "https://depannage-60-maquette.vercel.app/decrivez-votre-besoin"
+    }
+   ],
+   "cases": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "depannage-60-maquette/debut",
+     "note_section": 5,
+     "titre": "Fuite, panne, WC bouché ? On s’en occupe.",
+     "capture": "medias/depannage-60-maquette/debut-p1440.jpg",
+     "video": "medias/depannage-60-maquette/debut-p720.mp4",
+     "fiche": "sections/depannage-60-maquette/debut.json",
+     "en_ligne": "https://depannage-60-maquette.vercel.app"
+    },
+    {
+     "moment": true,
+     "capture": "moments/depannage-60-maquette/reseaux-1.jpg",
+     "legende": "le moment · 1/2"
+    },
+    {
+     "moment": true,
+     "capture": "moments/depannage-60-maquette/reseaux-2.jpg",
+     "legende": "le moment · 2/2"
+    },
+    {
+     "page": "prestations",
+     "role": "ouverture",
+     "id": "depannage-60-maquette/prestations-tarifs",
+     "note_section": 4,
+     "titre": "69 prestations,tarifs en clair.",
+     "capture": "medias/depannage-60-maquette/prestations-tarifs-p1440.jpg",
+     "video": null,
+     "fiche": "sections/depannage-60-maquette/prestations-tarifs.json",
+     "en_ligne": "https://depannage-60-maquette.vercel.app/prestations"
+    },
+    {
+     "page": "decrivez-votre-besoin",
+     "role": "outil-interactif",
+     "id": "depannage-60-maquette/decrivez-votre-besoin-questionnaire",
+     "note_section": 5,
+     "titre": "Qu’est-ce qui ne va pas ?",
+     "capture": "medias/depannage-60-maquette/decrivez-votre-besoin-questionnaire-p1440.jpg",
+     "video": "medias/depannage-60-maquette/decrivez-votre-besoin-questionnaire-p720.mp4",
+     "fiche": "sections/depannage-60-maquette/decrivez-votre-besoin-questionnaire.json",
+     "en_ligne": "https://depannage-60-maquette.vercel.app/decrivez-votre-besoin"
+    }
+   ]
+  }
+ ]
+}

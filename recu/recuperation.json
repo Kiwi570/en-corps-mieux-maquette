@@ -1,0 +1,710 @@
+{
+  "site": "https://www.en-corps-mieux-by-ln.fr/",
+  "date": "2026-12-14T19:26:21.299Z",
+  "pages": [
+    "https://www.en-corps-mieux-by-ln.fr/",
+    "https://www.en-corps-mieux-by-ln.fr/r%C3%A9servez",
+    "https://www.en-corps-mieux-by-ln.fr/tarifs",
+    "https://www.en-corps-mieux-by-ln.fr/reflexologieplantaire",
+    "https://www.en-corps-mieux-by-ln.fr/shiatsu",
+    "https://www.en-corps-mieux-by-ln.fr/deep-tissu",
+    "https://www.en-corps-mieux-by-ln.fr/pressoth%C3%A9rapie-jolt",
+    "https://www.en-corps-mieux-by-ln.fr/drainage-lymphatique",
+    "https://www.en-corps-mieux-by-ln.fr/maderotherapie",
+    "https://www.en-corps-mieux-by-ln.fr/kobido",
+    "https://www.en-corps-mieux-by-ln.fr/prestations",
+    "https://www.en-corps-mieux-by-ln.fr/politique-de-confidentialite",
+    "https://www.en-corps-mieux-by-ln.fr/cgv",
+    "https://www.en-corps-mieux-by-ln.fr/mentions-legales",
+    "https://www.en-corps-mieux-by-ln.fr/"
+  ],
+  "images": [
+    {
+      "fichier": "logo.png",
+      "nom": "logo",
+      "origine": "https://static.wixstatic.com/media/3cfd29_e1e61daad1c7426394ca4c3081a379b4~mv2.png",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 14,
+      "emplacement": "img (entete)",
+      "contexte": {
+        "alt": "logo @encorpsmieuxbyln",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1024,
+      "hauteur": 1024,
+      "poids": 849363,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "logo",
+      "marque": "principale"
+    },
+    {
+      "fichier": "collection-outils-bois-maderotherapie.jpg",
+      "nom": "collection-outils-bois-maderotherapie",
+      "origine": "https://static.wixstatic.com/media/3cfd29_3e8f1b673c3f45cdaa7e5885037afd40~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Collection d'outils en bois de madérothérapie — champignon, rouleau, coupe suédoise, raclette — posés devant une lampe de sel d'Himalaya et ",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1125,
+      "largeur_origine": 4608,
+      "hauteur_origine": 2592,
+      "poids": 149224,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "praticienne-effectuant-massage-dos.jpg",
+      "nom": "praticienne-effectuant-massage-dos",
+      "origine": "https://static.wixstatic.com/media/3cfd29_30d3a667d4cb4036ac5cec44be893cd0~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Praticienne effectuant un massage du dos, mains posées avec les pouces en L sur les omoplates d'une cliente, pour Libérer les tensions profo",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1322,
+      "largeur_origine": 2553,
+      "hauteur_origine": 1688,
+      "poids": 192541,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "praticienne-travaillant-points-tension.jpg",
+      "nom": "praticienne-travaillant-points-tension",
+      "origine": "https://static.wixstatic.com/media/3cfd29_fdc46563be5140c38e85ea7e70126c5f~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Praticienne travaillant les points de tension du haut du dos et des épaules avec des pressions profondes lors d'une séance de massage bien-ê",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1636,
+      "largeur_origine": 2063,
+      "hauteur_origine": 1688,
+      "poids": 363106,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "interieur-chaleureux-apaisant.png",
+      "nom": "interieur-chaleureux-apaisant",
+      "origine": "https://static.wixstatic.com/media/3cfd29_5ab0dcdd14b6423183c9d2cf20d5b48e~mv2.png",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Intérieur chaleureux et apaisant",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1122,
+      "hauteur": 1402,
+      "poids": 2524076,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "massages-bien-etre-reflexologie.jpg",
+      "nom": "massages-bien-etre-reflexologie",
+      "origine": "https://static.wixstatic.com/media/3cfd29_d486b91d52a542dab0f48c16dd89c326~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 900,
+      "hauteur": 1600,
+      "poids": 106338,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "maderotherapie-rouleau-long.jpg",
+      "nom": "maderotherapie-rouleau-long",
+      "origine": "https://static.wixstatic.com/media/3cfd29_0a3905c7626c42e5b34d0115b743f30a~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "madérothérapie rouleau long",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1600,
+      "hauteur": 900,
+      "poids": 96132,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "praticienne-travaillant-ouverture.jpg",
+      "nom": "praticienne-travaillant-ouverture",
+      "origine": "https://static.wixstatic.com/media/3cfd29_08550e366a73494e9f0268212de5ae2e~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Praticienne travaillant l'ouverture du diaphragme lors d'une séance de madérothérapie",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1600,
+      "hauteur": 900,
+      "poids": 132218,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "praticienne-utilisant-raclette-modelage.jpg",
+      "nom": "praticienne-utilisant-raclette-modelage",
+      "origine": "https://static.wixstatic.com/media/3cfd29_165b2966697f47d7a3e3c227ac07e744~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Praticienne utilisant une raclette pour un modelage sculptant des cuisses lors d'une séance de madérothérapie",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1600,
+      "hauteur": 900,
+      "poids": 109511,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "praticienne-utilisant-coupe-suedoise.jpg",
+      "nom": "praticienne-utilisant-coupe-suedoise",
+      "origine": "https://static.wixstatic.com/media/3cfd29_ecc5f22798534b48a413a0e031793118~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Praticienne utilisant une coupe suédoise pour remodeler la silhouette et drainer par la madérothérapie, En Corps Mieux by Ln",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1600,
+      "hauteur": 900,
+      "poids": 92177,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "praticienne-utilisant-rouleau-cubes.jpg",
+      "nom": "praticienne-utilisant-rouleau-cubes",
+      "origine": "https://static.wixstatic.com/media/3cfd29_3fa0279f2c3d4edabea8c6d5df104334~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Praticienne utilisant un rouleau de cubes en bois articulée pour un modelage drainant et raffermissant des cuisses en madérothérapie",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1600,
+      "hauteur": 900,
+      "poids": 90877,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "praticienne-soutenant-mobilisant-pied.jpg",
+      "nom": "praticienne-soutenant-mobilisant-pied",
+      "origine": "https://static.wixstatic.com/media/3cfd29_42498726e467460da9c56877e7d03d1f~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Praticienne soutenant et mobilisant le pied et la cheville lors d'un protocole de réflexologie plantaire",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1600,
+      "hauteur": 900,
+      "poids": 105456,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "praticienne-realisant-modelage-abdominal.jpg",
+      "nom": "praticienne-realisant-modelage-abdominal",
+      "origine": "https://static.wixstatic.com/media/3cfd29_592835e597ed432bb0b14aee591de9ee~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Praticienne réalisant un modelage abdominal manuel d'une séance de madérothérapie",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1600,
+      "hauteur": 900,
+      "poids": 123371,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "praticienne-realisant-massage-manuel.jpg",
+      "nom": "praticienne-realisant-massage-manuel",
+      "origine": "https://static.wixstatic.com/media/3cfd29_d6b98ca63fb14c30bd86dbf51903be31~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Praticienne réalisant un massage manuel de drainage et de tonification des jambes en préparation à l'utilisation des outils de la madérothér",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1600,
+      "hauteur": 900,
+      "poids": 108210,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "praticienne-appliquant-baton-moxa.jpg",
+      "nom": "praticienne-appliquant-baton-moxa",
+      "origine": "https://static.wixstatic.com/media/3cfd29_a7df2a25df5246f98a85f17886682823~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Praticienne appliquant un bâton de moxa dans le dos d'une cliente lors d'une séance de Shiatsu au cabinet En Corps Mieux by LN à Lacroix-Fal",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1600,
+      "hauteur": 900,
+      "poids": 118687,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "praticienne-travaillant-points-reflexes.jpg",
+      "nom": "praticienne-travaillant-points-reflexes",
+      "origine": "https://static.wixstatic.com/media/3cfd29_5a81206d680543ad91967aa03e6480bc~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "Praticienne travaillant les points réflexes de la plante du pied lors d'une séance de réflexologie plantaire",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1470,
+      "hauteur": 900,
+      "poids": 574494,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "portrait"
+    },
+    {
+      "fichier": "massages-bien-etre-reflexologie-2.jpg",
+      "nom": "massages-bien-etre-reflexologie-2",
+      "origine": "https://static.wixstatic.com/media/3cfd29_f46e3570036a46f3909ee974d464175d~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1600,
+      "hauteur": 800,
+      "poids": 1005443,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "logo-encorpsmieuxbyln.jpg",
+      "nom": "logo-encorpsmieuxbyln",
+      "origine": "https://static.wixstatic.com/media/3cfd29_fb7cdeeb0fb04391b4344815bd0ccb75~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "logo @encorpsmieuxbyln",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1024,
+      "hauteur": 1024,
+      "poids": 496577,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "massages-bien-etre-reflexologie-3.jpg",
+      "nom": "massages-bien-etre-reflexologie-3",
+      "origine": "https://static.wixstatic.com/media/3cfd29_96a3bf88b9b34445887bdf276e66a37c~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 965,
+      "hauteur": 1080,
+      "poids": 700471,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "massage-shiatsu-dos.jpg",
+      "nom": "massage-shiatsu-dos",
+      "origine": "https://static.wixstatic.com/media/3cfd29_0e381741dc96448fad1541416ca970e4~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "massage shiatsu du dos",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1280,
+      "hauteur": 720,
+      "poids": 57853,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "kobido-vibration-rides-sourire.jpg",
+      "nom": "kobido-vibration-rides-sourire",
+      "origine": "https://static.wixstatic.com/media/3cfd29_0bbc37b81dc949fc99662dd57e1fb9ae~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "kobido vibration rides du sourire",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1280,
+      "hauteur": 720,
+      "poids": 75550,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "reflexologie-plantaire.jpg",
+      "nom": "reflexologie-plantaire",
+      "origine": "https://static.wixstatic.com/media/3cfd29_4243071dee7d4b79a09b0c4b248dadc9~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "réflexologie plantaire",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 1024,
+      "hauteur": 900,
+      "poids": 319199,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "massage-profond-trapeze.jpg",
+      "nom": "massage-profond-trapeze",
+      "origine": "https://static.wixstatic.com/media/3cfd29_38c40aa64c08405f9c1e0fc0678bf925~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/",
+      "pages": 3,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "massage profond du trapèze",
+        "legende": "",
+        "titre": "",
+        "section": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "page": "Massages BIEN-Etre et Réflexologie à Lacroix-Falgarde",
+        "fichier_origine": ""
+      },
+      "largeur": 612,
+      "hauteur": 408,
+      "poids": 24830,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "bon-cadeau-encorpsmieux.jpg",
+      "nom": "bon-cadeau-encorpsmieux",
+      "origine": "https://static.wixstatic.com/media/3cfd29_ec8c75c0a2324fa58133c3fb3af7c036~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/tarifs",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "bon_cadeau_EnCorpsMieux",
+        "legende": "",
+        "titre": "",
+        "section": "BON CADEAU",
+        "page": "Tarifs | encorpsmieuxbyln",
+        "fichier_origine": ""
+      },
+      "largeur": 2000,
+      "hauteur": 1037,
+      "largeur_origine": 3240,
+      "hauteur_origine": 1680,
+      "poids": 68966,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "produit"
+    },
+    {
+      "fichier": "reflexologie-ingham-inspiree-medecine.jpg",
+      "nom": "reflexologie-ingham-inspiree-medecine",
+      "origine": "https://static.wixstatic.com/media/3cfd29_3ce11b8942c341e1ae218dc43703cce7~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/reflexologieplantaire",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "La Réflexologie INGHAM, Inspirée de la médecine traditionnelle chinoise, la réflexologie plantaire est une technique de soin naturelle qui r",
+        "page": "Réflexologie plantaire Toulouse Lacroix Falgarde | encorpsmieuxbyln",
+        "fichier_origine": ""
+      },
+      "largeur": 1600,
+      "hauteur": 1200,
+      "poids": 726886,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "moxibustion-shiatsu.jpg",
+      "nom": "moxibustion-shiatsu",
+      "origine": "https://static.wixstatic.com/media/3cfd29_7c424466b4c04d3eb09fe64e81532236~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/shiatsu",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "moxibustion shiatsu",
+        "legende": "",
+        "titre": "",
+        "section": "Le Zen Shiatsu (forme de shiatsu inspirée par Shizuto Masunaga), est une technique de massage japonaise, inspirée des principes de la médeci",
+        "page": "Massage Shiatsu à Lacroix-Falgarde | encorpsmieuxbyln",
+        "fichier_origine": ""
+      },
+      "largeur": 1600,
+      "hauteur": 900,
+      "poids": 96970,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "massage-profond-mollet.jpg",
+      "nom": "massage-profond-mollet",
+      "origine": "https://static.wixstatic.com/media/3cfd29_1ad566c40c7d4d7db429c41e67d8939f~mv2.jpg",
+      "page": "https://www.en-corps-mieux-by-ln.fr/deep-tissu",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "massage profond du mollet",
+        "legende": "",
+        "titre": "",
+        "section": "Le Deep Tissue est un massage musculaire profond, particulièrement adapté aux personnes qui ressentent des tensions persistantes, des raideu",
+        "page": "Massage Deep Tissue à Lacroix-Falgarde | encoprsmieuxbyLn",
+        "fichier_origine": ""
+      },
+      "largeur": 1263,
+      "hauteur": 2000,
+      "largeur_origine": 1284,
+      "hauteur_origine": 2034,
+      "poids": 269476,
+      "format": "jpeg",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "pressotherapie-jolt-lacroix-falgarde.webp",
+      "nom": "pressotherapie-jolt-lacroix-falgarde",
+      "origine": "https://static.wixstatic.com/media/3cfd29_e7cf33e24abe4aff8e384e9751bc8efa~mv2.webp",
+      "page": "https://www.en-corps-mieux-by-ln.fr/pressoth%C3%A9rapie-jolt",
+      "pages": 2,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "",
+        "page": "Pressothérapie JOLT Lacroix-Falgarde | encoprsmieuxbyLn",
+        "fichier_origine": ""
+      },
+      "largeur": 1080,
+      "hauteur": 1080,
+      "poids": 87668,
+      "format": "webp",
+      "transparence": false,
+      "drapeau": "lieu"
+    },
+    {
+      "fichier": "corps-mieux-by-ln.png",
+      "nom": "corps-mieux-by-ln",
+      "origine": "https://static.wixstatic.com/media/3cfd29_bbd4396a137a47a69d5a5eeb6c306cce~mv2.png",
+      "page": "https://www.en-corps-mieux-by-ln.fr/prestations",
+      "pages": 1,
+      "emplacement": "img",
+      "contexte": {
+        "alt": "",
+        "legende": "",
+        "titre": "",
+        "section": "En corps mieux by LN",
+        "page": "En corps mieux by LN",
+        "fichier_origine": ""
+      },
+      "largeur": 768,
+      "hauteur": 768,
+      "poids": 1005265,
+      "format": "png",
+      "transparence": false,
+      "drapeau": "autre"
+    }
+  ],
+  "ecartees": [
+    {
+      "url": "https://static.wixstatic.com/media/3cfd29_9b54852306d148e9b993c1f280919c7b~mv2.jpg",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/3cfd29_580cb6c82e1443e18026d850424144f9~mv2.jpg",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/3cfd29_0d33c14d192f47d0958cfa1a9265175a~mv2.jpg",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/11062b_9b5a3b3607694630a7253c5fc4ff6476~mv2.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/11062b_a84995cc8b024f4ea398f5744a56bc27~mv2.png",
+      "raison": "icone"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/3cfd29_fcd0bf6f8b454b86bd1dbe459e9038a1~mv2.jpg",
+      "raison": "meme image que https://static.wixstatic.com/media/3cfd29_0a3905c7626c42e5b34d0115b743f30a~mv2.jpg en 1600x900"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/3cfd29_d831b37e77e54077afdaca536a948b4f~mv2.jpg",
+      "raison": "meme image que https://static.wixstatic.com/media/3cfd29_0e381741dc96448fad1541416ca970e4~mv2.jpg en 1280x720"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/3cfd29_935f053768f2420d85a8456d8c4c7373~mv2.jpg",
+      "raison": "meme image que https://static.wixstatic.com/media/3cfd29_0bbc37b81dc949fc99662dd57e1fb9ae~mv2.jpg en 1280x720"
+    },
+    {
+      "url": "https://static.wixstatic.com/media/3cfd29_cf8645a7cc96457ebb26b80f6200e60c~mv2.jpg",
+      "raison": "meme image que https://static.wixstatic.com/media/3cfd29_38c40aa64c08405f9c1e0fc0678bf925~mv2.jpg en 612x408"
+    }
+  ]
+}

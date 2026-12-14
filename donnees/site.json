@@ -1,0 +1,18 @@
+{
+  "nom": "En Corps Mieux by Ln",
+  "adresse": "https://en-corps-mieux-maquette.vercel.app",
+  "siteActuel": "www.en-corps-mieux-by-ln.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "soins", "tarifs", "helene", "contact"],
+  "actionEntete": { "page": "contact", "ancre": "reserver" },
+  "couleurs": { "fond": "#4B5A36", "texte": "#F6F0E6", "voile": "#4B5A36", "theme": "#4B5A36", "ouverture": "#4B5A36", "menu": "#3E4B2C" },
+  "formeVoile": "iris",
+  "contact": { "telephone": "06 64 00 54 86", "telephoneLien": "+33664005486", "email": "contact@en-corps-mieux-by-ln.fr", "adresse": "Spring Studio, 9 avenue de Falgarde, 31120 Lacroix-Falgarde" },
+  "calendly": "https://calendly.com/encorpsmieuxbyln",
+  "instagram": "https://www.instagram.com/en_corps_mieux_by_ln/",
+  "facebook": "https://www.facebook.com/profile.php?id=61574378687964",
+  "polices": ["/assets/fonts/spectral-latin-300-normal.woff2", "/assets/fonts/figtree-latin-400-normal.woff2"],
+  "imagePartage": "helene-debout-1080.webp",
+  "curseur": false
+}

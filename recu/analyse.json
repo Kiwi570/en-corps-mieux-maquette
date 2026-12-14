@@ -1,0 +1,1954 @@
+{
+  "dossier": "/home/claude/en-corps-mieux-maquette/recu",
+  "date": "2026-12-14T19:44:37.808Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [
+    {
+      "garder": "logo.png",
+      "ecarter": "logo-encorpsmieuxbyln.jpg",
+      "type": "doublon",
+      "distance": 6,
+      "ressemblance": 1
+    }
+  ],
+  "images": [
+    {
+      "fichier": "logo.png",
+      "nom": "logo",
+      "drapeau": "logo",
+      "largeur": 1024,
+      "hauteur": 1024,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 849363,
+      "transparence": false,
+      "sujet": {
+        "x": 15.6,
+        "y": 21.9,
+        "l": 65.6,
+        "h": 56.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        48
+      ],
+      "cadrage_css": "50% 48%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "haut",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "bas",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "gauche",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 20.8,
+        "bruit": 0.53,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "620c1e6b2b060c10",
+      "drapeaux": [
+        "logo",
+        "calme droite/haut/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "collection-outils-bois-maderotherapie.jpg",
+      "nom": "collection-outils-bois-maderotherapie",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 149224,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 11.1,
+        "l": 100,
+        "h": 88.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        45
+      ],
+      "cadrage_css": "49% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 4.7,
+        "bruit": 0.29,
+        "compression": 1.55,
+        "faible": true,
+        "raisons": [
+          "floue",
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "c0b0b0b0d5cdb0b3",
+      "drapeaux": [
+        "produit",
+        "floue",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "praticienne-effectuant-massage-dos.jpg",
+      "nom": "praticienne-effectuant-massage-dos",
+      "drapeau": "portrait",
+      "largeur": 2000,
+      "hauteur": 1322,
+      "ratio": "3:2",
+      "ratio_valeur": 1.513,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 192541,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 0,
+        "l": 96.9,
+        "h": 95.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        44
+      ],
+      "cadrage_css": "59% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.41,
+          "ton": "moyen",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 10,
+        "bruit": 0.39,
+        "compression": 1.58,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "55446869f8b2c285",
+      "drapeaux": [
+        "portrait",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "praticienne-travaillant-points-tension.jpg",
+      "nom": "praticienne-travaillant-points-tension",
+      "drapeau": "portrait",
+      "largeur": 2000,
+      "hauteur": 1636,
+      "ratio": "5:4",
+      "ratio_valeur": 1.222,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 363106,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 75,
+        "h": 96.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        51
+      ],
+      "cadrage_css": "38% 51%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        }
+      ],
+      "qualite": {
+        "nettete": 16,
+        "bruit": 0.54,
+        "compression": 1.58,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "52426fe6ac98f8f8",
+      "drapeaux": [
+        "portrait",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "interieur-chaleureux-apaisant.png",
+      "nom": "interieur-chaleureux-apaisant",
+      "drapeau": "lieu",
+      "largeur": 1122,
+      "hauteur": 1402,
+      "ratio": "4:5",
+      "ratio_valeur": 0.8,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 2524076,
+      "transparence": false,
+      "sujet": {
+        "x": 3.8,
+        "y": 9.4,
+        "l": 88.5,
+        "h": 87.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        50
+      ],
+      "cadrage_css": "42% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "clair",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0.81
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.79
+        }
+      ],
+      "qualite": {
+        "nettete": 49.9,
+        "bruit": 1.47,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "c09031c5811b36de",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "massages-bien-etre-reflexologie.jpg",
+      "nom": "massages-bien-etre-reflexologie",
+      "drapeau": "lieu",
+      "largeur": 900,
+      "hauteur": 1600,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 106338,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        45
+      ],
+      "cadrage_css": "51% 45%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 9,
+        "bruit": 0.35,
+        "compression": 1.4,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "67c34b2983d10925",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "maderotherapie-rouleau-long.jpg",
+      "nom": "maderotherapie-rouleau-long",
+      "drapeau": "lieu",
+      "largeur": 1600,
+      "hauteur": 900,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 96132,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 11.1,
+        "l": 100,
+        "h": 88.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        69,
+        54
+      ],
+      "cadrage_css": "69% 54%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.89
+        }
+      ],
+      "qualite": {
+        "nettete": 8.3,
+        "bruit": 0.38,
+        "compression": 1.64,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8ac30520318fee76",
+      "drapeaux": [
+        "lieu",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "praticienne-travaillant-ouverture.jpg",
+      "nom": "praticienne-travaillant-ouverture",
+      "drapeau": "portrait",
+      "largeur": 1600,
+      "hauteur": 900,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 132218,
+      "transparence": false,
+      "sujet": {
+        "x": 18.8,
+        "y": 0,
+        "l": 46.9,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        27
+      ],
+      "cadrage_css": "52% 27%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "gauche",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "haut",
+          "score": 0.37,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        }
+      ],
+      "qualite": {
+        "nettete": 14.5,
+        "bruit": 0.57,
+        "compression": 1.48,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "1484040c0c383838",
+      "drapeaux": [
+        "portrait",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "praticienne-utilisant-raclette-modelage.jpg",
+      "nom": "praticienne-utilisant-raclette-modelage",
+      "drapeau": "portrait",
+      "largeur": 1600,
+      "hauteur": 900,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 109511,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        65,
+        49
+      ],
+      "cadrage_css": "65% 49%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 12.5,
+        "bruit": 0.51,
+        "compression": 1.51,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "ab941143ef1e7ebe",
+      "drapeaux": [
+        "portrait",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "praticienne-utilisant-coupe-suedoise.jpg",
+      "nom": "praticienne-utilisant-coupe-suedoise",
+      "drapeau": "portrait",
+      "largeur": 1600,
+      "hauteur": 900,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 92177,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 11.1,
+        "l": 96.9,
+        "h": 88.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        65,
+        51
+      ],
+      "cadrage_css": "65% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.82
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 6.7,
+        "bruit": 0.33,
+        "compression": 1.81,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "62ba8bcb3b9bfb33",
+      "drapeaux": [
+        "portrait",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "praticienne-utilisant-rouleau-cubes.jpg",
+      "nom": "praticienne-utilisant-rouleau-cubes",
+      "drapeau": "portrait",
+      "largeur": 1600,
+      "hauteur": 900,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 90877,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 96.9,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        48
+      ],
+      "cadrage_css": "49% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "droite",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 8.4,
+        "bruit": 0.35,
+        "compression": 1.81,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "a6b2939f17efdb7b",
+      "drapeaux": [
+        "portrait",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "praticienne-soutenant-mobilisant-pied.jpg",
+      "nom": "praticienne-soutenant-mobilisant-pied",
+      "drapeau": "portrait",
+      "largeur": 1600,
+      "hauteur": 900,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 105456,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 0,
+        "l": 96.9,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        59,
+        53
+      ],
+      "cadrage_css": "59% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 13.5,
+        "bruit": 0.37,
+        "compression": 1.68,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "bebca433381f6bd0",
+      "drapeaux": [
+        "portrait",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "praticienne-realisant-modelage-abdominal.jpg",
+      "nom": "praticienne-realisant-modelage-abdominal",
+      "drapeau": "portrait",
+      "largeur": 1600,
+      "hauteur": 900,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 123371,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 0,
+        "l": 75,
+        "h": 94.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        29
+      ],
+      "cadrage_css": "49% 29%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "moyen",
+          "recouvre_sujet": 0.63
+        },
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.75
+        }
+      ],
+      "qualite": {
+        "nettete": 16.4,
+        "bruit": 0.54,
+        "compression": 1.52,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "8e0606869e9c1c1c",
+      "drapeaux": [
+        "portrait",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "praticienne-realisant-massage-manuel.jpg",
+      "nom": "praticienne-realisant-massage-manuel",
+      "drapeau": "portrait",
+      "largeur": 1600,
+      "hauteur": 900,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 108210,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        68,
+        51
+      ],
+      "cadrage_css": "68% 51%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 9.4,
+        "bruit": 0.39,
+        "compression": 1.62,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "4aa2e1e3cede7ebe",
+      "drapeaux": [
+        "portrait",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "praticienne-appliquant-baton-moxa.jpg",
+      "nom": "praticienne-appliquant-baton-moxa",
+      "drapeau": "portrait",
+      "largeur": 1600,
+      "hauteur": 900,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 118687,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        41
+      ],
+      "cadrage_css": "50% 41%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.02,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 22.9,
+        "bruit": 0.4,
+        "compression": 1.43,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "2029223232b0e0c4",
+      "drapeaux": [
+        "portrait"
+      ]
+    },
+    {
+      "fichier": "praticienne-travaillant-points-reflexes.jpg",
+      "nom": "praticienne-travaillant-points-reflexes",
+      "drapeau": "portrait",
+      "largeur": 1470,
+      "hauteur": 900,
+      "ratio": "16:10",
+      "ratio_valeur": 1.633,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 574494,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 95,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        42
+      ],
+      "cadrage_css": "44% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        },
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 6.5,
+        "bruit": 0.52,
+        "compression": 0.87,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "39697c7df6ece5ce",
+      "drapeaux": [
+        "portrait"
+      ]
+    },
+    {
+      "fichier": "massages-bien-etre-reflexologie-2.jpg",
+      "nom": "massages-bien-etre-reflexologie-2",
+      "drapeau": "lieu",
+      "largeur": 1600,
+      "hauteur": 800,
+      "ratio": "2:1",
+      "ratio_valeur": 2,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 1005443,
+      "transparence": false,
+      "sujet": {
+        "x": 25,
+        "y": 0,
+        "l": 46.9,
+        "h": 87.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        20
+      ],
+      "cadrage_css": "52% 20%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "droite",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "gauche",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        }
+      ],
+      "qualite": {
+        "nettete": 15.3,
+        "bruit": 0.89,
+        "compression": 1.26,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "8e0606869e9c5c1c",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "logo-encorpsmieuxbyln.jpg",
+      "nom": "logo-encorpsmieuxbyln",
+      "drapeau": "lieu",
+      "largeur": 1024,
+      "hauteur": 1024,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 496577,
+      "transparence": false,
+      "sujet": {
+        "x": 15.6,
+        "y": 21.9,
+        "l": 65.6,
+        "h": 56.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        48
+      ],
+      "cadrage_css": "50% 48%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "haut",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "bas",
+          "score": 0.8,
+          "ton": "clair",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "gauche",
+          "score": 0.78,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 21,
+        "bruit": 0.79,
+        "compression": 0.94,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "208e1e6b2b060430",
+      "doublon_de": {
+        "fichier": "logo.png",
+        "type": "doublon",
+        "distance": 6,
+        "ressemblance": 1
+      },
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "doublon de logo.png",
+        "calme droite/haut/bas/gauche"
+      ]
+    },
+    {
+      "fichier": "massages-bien-etre-reflexologie-3.jpg",
+      "nom": "massages-bien-etre-reflexologie-3",
+      "drapeau": "lieu",
+      "largeur": 965,
+      "hauteur": 1080,
+      "ratio": "0.89",
+      "ratio_valeur": 0.894,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 700471,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 96.6,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        53
+      ],
+      "cadrage_css": "42% 53%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.08,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "droite",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 19.3,
+        "bruit": 0.8,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "965 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "a5c6020b8fd37f1d",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "massage-shiatsu-dos.jpg",
+      "nom": "massage-shiatsu-dos",
+      "drapeau": "lieu",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 57853,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        35,
+        56
+      ],
+      "cadrage_css": "35% 56%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 6.4,
+        "bruit": 0.35,
+        "compression": 1.7,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "ad86e6b4606462b2",
+      "drapeaux": [
+        "lieu",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "kobido-vibration-rides-sourire.jpg",
+      "nom": "kobido-vibration-rides-sourire",
+      "drapeau": "lieu",
+      "largeur": 1280,
+      "hauteur": 720,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 75550,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        49
+      ],
+      "cadrage_css": "48% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 15.6,
+        "bruit": 0.47,
+        "compression": 1.49,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "403102646d494972",
+      "drapeaux": [
+        "lieu",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "reflexologie-plantaire.jpg",
+      "nom": "reflexologie-plantaire",
+      "drapeau": "lieu",
+      "largeur": 1024,
+      "hauteur": 900,
+      "ratio": "1.14",
+      "ratio_valeur": 1.138,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 319199,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 3.4,
+        "l": 100,
+        "h": 93.1,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        42
+      ],
+      "cadrage_css": "54% 42%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.39,
+          "ton": "clair",
+          "recouvre_sujet": 0.9
+        },
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.9
+        },
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.93
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.93
+        }
+      ],
+      "qualite": {
+        "nettete": 6.4,
+        "bruit": 0.49,
+        "compression": 1.64,
+        "faible": true,
+        "raisons": [
+          "1024 px de large",
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "f3b3f1dada92923d",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "massage-profond-trapeze.jpg",
+      "nom": "massage-profond-trapeze",
+      "drapeau": "lieu",
+      "largeur": 612,
+      "hauteur": 408,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 24830,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 96.9,
+        "h": 95.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        43
+      ],
+      "cadrage_css": "54% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0.05,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 8.3,
+        "bruit": 0.45,
+        "compression": 1.72,
+        "faible": true,
+        "raisons": [
+          "612 px de large",
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "d3793c5ccd273bbb",
+      "drapeaux": [
+        "lieu",
+        "petite",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "bon-cadeau-encorpsmieux.jpg",
+      "nom": "bon-cadeau-encorpsmieux",
+      "drapeau": "produit",
+      "largeur": 2000,
+      "hauteur": 1037,
+      "ratio": "1.93",
+      "ratio_valeur": 1.929,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 68966,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 23.5,
+        "l": 31.3,
+        "h": 17.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        26,
+        31
+      ],
+      "cadrage_css": "26% 31%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.91,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.9,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.71,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 40.2,
+        "bruit": 0.11,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "84223424232322a4",
+      "drapeaux": [
+        "produit",
+        "calme droite/bas/haut/gauche"
+      ]
+    },
+    {
+      "fichier": "reflexologie-ingham-inspiree-medecine.jpg",
+      "nom": "reflexologie-ingham-inspiree-medecine",
+      "drapeau": "lieu",
+      "largeur": 1600,
+      "hauteur": 1200,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 726886,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        53
+      ],
+      "cadrage_css": "54% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 8.3,
+        "bruit": 0.95,
+        "compression": 1.06,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "62a2e3f3b38ee863",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "moxibustion-shiatsu.jpg",
+      "nom": "moxibustion-shiatsu",
+      "drapeau": "lieu",
+      "largeur": 1600,
+      "hauteur": 900,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 96970,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        41
+      ],
+      "cadrage_css": "50% 41%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.03,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 9,
+        "bruit": 0.34,
+        "compression": 1.5,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "cdc9f370b16248c0",
+      "drapeaux": [
+        "lieu",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "massage-profond-mollet.jpg",
+      "nom": "massage-profond-mollet",
+      "drapeau": "lieu",
+      "largeur": 1263,
+      "hauteur": 2000,
+      "ratio": "10:16",
+      "ratio_valeur": 0.632,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 269476,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 95.2,
+        "h": 90.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        43
+      ],
+      "cadrage_css": "57% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "clair",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.8
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.95
+        }
+      ],
+      "qualite": {
+        "nettete": 20.7,
+        "bruit": 0.41,
+        "compression": 0.88,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "279d89c30704f878",
+      "drapeaux": [
+        "lieu"
+      ]
+    },
+    {
+      "fichier": "pressotherapie-jolt-lacroix-falgarde.webp",
+      "nom": "pressotherapie-jolt-lacroix-falgarde",
+      "drapeau": "lieu",
+      "largeur": 1080,
+      "hauteur": 1080,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 87668,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        55
+      ],
+      "cadrage_css": "42% 55%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.01,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 19.2,
+        "bruit": 0.53,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1080 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "cec4041696965f1f",
+      "drapeaux": [
+        "lieu",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "corps-mieux-by-ln.png",
+      "nom": "corps-mieux-by-ln",
+      "drapeau": "autre",
+      "largeur": 768,
+      "hauteur": 768,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 1005265,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 34.4,
+        "l": 93.8,
+        "h": 62.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        71
+      ],
+      "cadrage_css": "53% 71%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "droite",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "clair",
+          "recouvre_sujet": 0.85
+        }
+      ],
+      "qualite": {
+        "nettete": 48.7,
+        "bruit": 2.21,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "768 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "07136d250501130e",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme haut"
+      ]
+    }
+  ]
+}

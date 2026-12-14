@@ -1,0 +1,293 @@
+{
+ "envies": [
+  {
+   "id": "tous",
+   "nom": "Tous les soins"
+  },
+  {
+   "id": "detente",
+   "nom": "Détente"
+  },
+  {
+   "id": "legerete",
+   "nom": "Légèreté"
+  },
+  {
+   "id": "recuperation",
+   "nom": "Récupération"
+  },
+  {
+   "id": "visage",
+   "nom": "Visage"
+  }
+ ],
+ "paliers": [
+  {
+   "id": "surface",
+   "nom": "En surface",
+   "pression": 0.14,
+   "phrase": "Des gestes fins, qui lissent et stimulent, sans jamais forcer.",
+   "soins": [
+    "kobido"
+   ],
+   "image": "kobido",
+   "alt": "Kobido : Hélène travaille le visage d'une cliente"
+  },
+  {
+   "id": "lymphe",
+   "nom": "Sous la peau, la lymphe",
+   "pression": 0.32,
+   "phrase": "La lymphe n'a pas de pompe : elle avance au rythme des gestes, doux ou plus toniques.",
+   "soins": [
+    "drainage",
+    "jolt"
+   ],
+   "rituel": true,
+   "image": "drainage",
+   "alt": "Drainage lymphatique : les mains remontent le long de la cuisse"
+  },
+  {
+   "id": "tissus",
+   "nom": "Les tissus profonds",
+   "pression": 0.56,
+   "phrase": "Les outils en bois alternent avec les mains, en gestes énergiques et fluides.",
+   "soins": [
+    "madero"
+   ],
+   "image": "madero-coupe",
+   "alt": "Madérothérapie : la coupe suédoise glisse sur la jambe"
+  },
+  {
+   "id": "muscle",
+   "nom": "Jusqu'au muscle",
+   "pression": 0.86,
+   "phrase": "Des manœuvres lentes et appuyées sur les tensions, à une pression qui ne vise pas à faire mal.",
+   "soins": [
+    "deep"
+   ],
+   "image": "deep-dos",
+   "alt": "Deep Tissue : pression lente sur le haut du dos"
+  },
+  {
+   "id": "points",
+   "nom": "Par points, habillé",
+   "pression": 0.24,
+   "phrase": "Sans huile, en tenue confortable : des pressions précises le long du corps ou sous les pieds.",
+   "soins": [
+    "shiatsu",
+    "reflexo"
+   ],
+   "image": "shiatsu",
+   "alt": "Shiatsu : pression des paumes le long du dos"
+  }
+ ],
+ "soins": [
+  {
+   "id": "kobido",
+   "nom": "Kobido",
+   "sous": "Massage japonais du visage",
+   "envies": [
+    "visage",
+    "detente"
+   ],
+   "zone": "Visage",
+   "texte": "Un massage du visage venu du Japon, qui associe lissage, drainage, stimulation et relaxation. Les tensions du visage se relâchent, le teint paraît plus lumineux et les traits reposés.",
+   "deroule": "Allongé, une heure de gestes fins sur le visage.",
+   "formules": [
+    {
+     "nom": "Séance",
+     "duree": "1 h",
+     "prix": "85 €"
+    }
+   ],
+   "carte": {
+    "nom": "Carte 6 séances",
+    "prix": "460 €",
+    "avant": "510 €",
+    "economie": 50
+   },
+   "precautions": "",
+   "image": "kobido",
+   "alt": "Kobido : Hélène travaille le visage d'une cliente allongée"
+  },
+  {
+   "id": "madero",
+   "nom": "Madérothérapie",
+   "sous": "Modelage aux outils en bois",
+   "envies": [
+    "legerete"
+   ],
+   "zone": "Cuisses, hanches, ventre, bras, fessiers, dos, jambes",
+   "texte": "La « thérapie du bois », venue de Colombie : les mains alternent avec des outils en bois (champignon, rouleau, coupe suédoise, raclette) qui travaillent les tissus profonds, en gestes énergiques et fluides. Un bilan et un protocole sont établis à la première séance.",
+   "deroule": "Huile biologique, déshabillage partiel (un string jetable est fourni). De 30 min pour les bras à 1 h 30 pour deux zones. Pour un résultat suivi, une cure de 4 à 10 séances, une à deux fois par semaine.",
+   "formules": [
+    {
+     "nom": "1 zone",
+     "duree": "1 h",
+     "prix": "85 €"
+    },
+    {
+     "nom": "2 zones",
+     "duree": "1 h 30",
+     "prix": "120 €"
+    }
+   ],
+   "carte": {
+    "nom": "Carte Maintien, 6 séances de 1 h",
+    "prix": "460 €",
+    "avant": "510 €",
+    "economie": 50
+   },
+   "carte2": {
+    "nom": "Carte Maintien, 6 séances de 1 h 30",
+    "prix": "650 €",
+    "avant": "720 €",
+    "economie": 70
+   },
+   "precautions": "Déconseillée en cas de grossesse, de thrombose, phlébite ou varices sévères, de maladie cardiaque grave, d'hypertension, d'infection de la peau, de fièvre ou de chirurgie récente. En cas de doute, l'avis de votre médecin.",
+   "image": "madero-coupe",
+   "alt": "Madérothérapie : la coupe suédoise en bois glisse sur une jambe"
+  },
+  {
+   "id": "drainage",
+   "nom": "Drainage lymphatique",
+   "sous": "Méthodes Vodder et Renata",
+   "envies": [
+    "legerete",
+    "detente"
+   ],
+   "zone": "Tout le corps",
+   "texte": "Deux méthodes réunies : les gestes doux, précis et réguliers de la méthode Vodder, et les pompages plus toniques et rythmés de la méthode Renata. Un soin de bien-être pour une sensation de légèreté, surtout quand les jambes sont lourdes. Ce n'est pas un drainage médical.",
+   "deroule": "Un échange avant la première séance, puis un massage à l'huile biologique, qui prépare d'abord les grandes zones de drainage avant de travailler le corps.",
+   "formules": [
+    {
+     "nom": "Séance",
+     "duree": "1 h",
+     "prix": "85 €"
+    },
+    {
+     "nom": "Rituel Légèreté (drainage et pressothérapie JOLT)",
+     "duree": "1 h 30",
+     "prix": "120 €"
+    }
+   ],
+   "precautions": "Déconseillé, sauf accord médical, en cas d'infection ou d'inflammation aiguë, de caillot ou de thrombose, de certaines maladies du cœur ou de certains cancers. Le soin ne remplace pas un suivi médical.",
+   "image": "drainage",
+   "alt": "Drainage lymphatique : les mains d'Hélène remontent le long de la cuisse"
+  },
+  {
+   "id": "jolt",
+   "nom": "Pressothérapie JOLT",
+   "sous": "Compression douce, des pieds vers les hanches",
+   "envies": [
+    "legerete",
+    "recuperation"
+   ],
+   "zone": "Jambes et fessiers",
+   "texte": "Installé dans le pantalon JOLT, vous laissez des chambres d'air se gonfler puis se dégonfler l'une après l'autre, des pieds vers les fesses. Une sensation enveloppante, seule après un effort ou les jambes fatiguées, ou en fin de drainage.",
+   "deroule": "Trente minutes, allongé et habillé, dans le pantalon de pressothérapie.",
+   "formules": [
+    {
+     "nom": "Séance",
+     "duree": "30 min",
+     "prix": "35 €"
+    },
+    {
+     "nom": "Rituel Légèreté (drainage et pressothérapie)",
+     "duree": "1 h 30",
+     "prix": "120 €"
+    }
+   ],
+   "carte": {
+    "nom": "Carte 10 séances",
+    "prix": "320 €",
+    "avant": "350 €",
+    "economie": 30
+   },
+   "precautions": "Déconseillée en cas de phlébite ou de thrombose, d'embolie pulmonaire récente, d'insuffisance cardiaque, d'infection aiguë ou d'un gonflement d'origine inconnue. Une jambe brutalement gonflée, rouge ou chaude demande d'abord un avis médical.",
+   "image": "",
+   "alt": ""
+  },
+  {
+   "id": "deep",
+   "nom": "Deep Tissue",
+   "sous": "Massage musculaire profond",
+   "envies": [
+    "recuperation",
+    "detente"
+   ],
+   "zone": "Dos, épaules, nuque, jambes, fessiers, bras ou tout le corps",
+   "texte": "Pour les tensions qui durent, les raideurs, et les corps très sollicités. Plus appuyé qu'un massage relaxant, avec des mouvements lents et précis, à une pression adaptée qui ne vise pas à faire mal.",
+   "deroule": "Un échange sur votre activité et vos zones de tension, puis un massage au rythme lent, dont la pression s'ajuste pendant la séance.",
+   "formules": [
+    {
+     "nom": "Séance",
+     "duree": "1 h",
+     "prix": "75 €"
+    },
+    {
+     "nom": "Récup Jambes, après le sport ou une randonnée",
+     "duree": "30 min",
+     "prix": "45 €"
+    }
+   ],
+   "precautions": "Déconseillé en cas de blessure récente, d'inflammation, de fièvre, d'infection, de problème circulatoire important ou de chirurgie récente.",
+   "image": "deep-dos",
+   "alt": "Deep Tissue : pression lente des deux mains sur le haut du dos"
+  },
+  {
+   "id": "shiatsu",
+   "nom": "Shiatsu",
+   "sous": "Zen Shiatsu, pressions des doigts",
+   "envies": [
+    "detente"
+   ],
+   "zone": "Tout le corps, habillé",
+   "texte": "Une technique japonaise, dans la lignée du Zen Shiatsu de Shizuto Masunaga : des pressions rythmées des pouces, des paumes et des coudes le long des méridiens, pour relâcher les tensions et se poser, corps et esprit.",
+   "deroule": "Habillé, en vêtements confortables, sans huile ni crème. Une heure trente. En option, la moxibustion : une chaleur douce d'armoise séchée sur certains points.",
+   "formules": [
+    {
+     "nom": "Séance",
+     "duree": "1 h 30",
+     "prix": "90 €"
+    },
+    {
+     "nom": "Option moxibustion",
+     "duree": "10 min",
+     "prix": "+ 10 €"
+    }
+   ],
+   "precautions": "Déconseillé en cas de fièvre ou d'infection aiguë, de trouble cardiaque ou circulatoire important, de fracture, de plaie ou de brûlure, d'ostéoporose sévère ou de chirurgie récente. Au premier trimestre de grossesse, une séance adaptée se décide ensemble.",
+   "image": "shiatsu",
+   "alt": "Shiatsu : pression des paumes le long du dos"
+  },
+  {
+   "id": "reflexo",
+   "nom": "Réflexologie plantaire",
+   "sous": "Le bien-être commence sous vos pieds",
+   "envies": [
+    "detente",
+    "legerete"
+   ],
+   "zone": "Pieds",
+   "texte": "Chaque zone du pied correspond à une partie du corps : des pressions précises sur ces zones réflexes, pour un soin doux et profond, qui n'est pas un simple massage des pieds. Elle ne remplace pas un traitement médical.",
+   "deroule": "Allongé et habillé, seuls les pieds sont dénudés. Une pression agréable, parfois plus sensible sur certaines zones. Pensez à bien boire après la séance.",
+   "formules": [
+    {
+     "nom": "Séance",
+     "duree": "50 min",
+     "prix": "65 €"
+    }
+   ],
+   "carte": {
+    "nom": "Carte 6 séances",
+    "prix": "350 €",
+    "avant": "390 €",
+    "economie": 40
+   },
+   "precautions": "Déconseillée en cas de grossesse, de diabète, de trouble circulatoire, de cancer, de maladie cardiaque ou de pacemaker, d'insuffisance du foie ou des reins, d'opération de moins de 3 mois, de fièvre ou de crise d'asthme récentes, ou de blessure au pied.",
+   "image": "reflexo-cheville",
+   "alt": "Réflexologie plantaire : Hélène soutient et mobilise le pied"
+  }
+ ]
+}

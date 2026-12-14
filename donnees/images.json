@@ -1,0 +1,1778 @@
+{
+  "logo-source": {
+    "nom": "logo-source",
+    "source": "recu/logo-clair.png",
+    "role": "logo",
+    "alt": "En Corps Mieux by Ln",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "4dd5a49c5056bbd3",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-source-240.webp",
+      "logo-source-480.webp"
+    ],
+    "poids": {
+      "logo-source-240.webp": 10526,
+      "logo-source-480.webp": 25806
+    },
+    "media": "c.media({ nom: 'logo-source', alt: \"En Corps Mieux by Ln\", sizes: '240px' })"
+  },
+  "ouverture-mains-dos": {
+    "nom": "ouverture-mains-dos",
+    "source": "recu/chaud/praticienne-travaillant-points-tension.jpg",
+    "role": "carte-service",
+    "alt": "Les mains d'Hélène posées sur le dos d'une cliente, pendant un massage",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "21e07495c8ff8d1f",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.57,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 86,
+      "top": 0,
+      "width": 1309,
+      "height": 1636,
+      "source": [
+        2000,
+        1636
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "ouverture-mains-dos-480.webp",
+      "ouverture-mains-dos-640.webp",
+      "ouverture-mains-dos-1168.webp"
+    ],
+    "poids": {
+      "ouverture-mains-dos-480.webp": 17368,
+      "ouverture-mains-dos-640.webp": 27932,
+      "ouverture-mains-dos-1168.webp": 77726
+    },
+    "media": "c.media({ nom: 'ouverture-mains-dos', alt: \"Les mains d'Hélène posées sur le dos d'une cliente, pendant un massage\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "helene-portrait": {
+    "nom": "helene-portrait",
+    "source": "recu/chaud/massages-bien-etre-reflexologie.jpg",
+    "role": "portrait",
+    "alt": "Hélène, praticienne en massage et réflexologie, assise au Spring Studio",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "37e1d2aa01de4973",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      784
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 42%"
+    },
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 53,
+      "width": 900,
+      "height": 1125,
+      "source": [
+        900,
+        1600
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "helene-portrait-480.webp",
+      "helene-portrait-640.webp",
+      "helene-portrait-784.webp",
+      "helene-portrait-mobile-640.webp",
+      "helene-portrait-mobile-1080.webp"
+    ],
+    "poids": {
+      "helene-portrait-480.webp": 14828,
+      "helene-portrait-640.webp": 21048,
+      "helene-portrait-784.webp": 27512,
+      "helene-portrait-mobile-640.webp": 20468,
+      "helene-portrait-mobile-1080.webp": 40038
+    },
+    "media": "c.media({ nom: 'helene-portrait', alt: \"Hélène, praticienne en massage et réflexologie, assise au Spring Studio\", cadrage: '50% 38%', cadrageMobile: '50% 42%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "studio-salle": {
+    "nom": "studio-salle",
+    "source": "recu/chaud/interieur-chaleureux-apaisant.jpg",
+    "role": "carte-service",
+    "alt": "La salle de soin du Spring Studio : table de massage, linge plié, plante et bougies",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c2b3ebd2e14e5eef",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "41% 52%",
+    "sujet": {
+      "x": 3.8,
+      "y": 9.4,
+      "l": 88.5,
+      "h": 87.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1122,
+      "height": 1402,
+      "source": [
+        1122,
+        1402
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "studio-salle-480.webp",
+      "studio-salle-640.webp",
+      "studio-salle-1168.webp"
+    ],
+    "poids": {
+      "studio-salle-480.webp": 37682,
+      "studio-salle-640.webp": 67214,
+      "studio-salle-1168.webp": 166022
+    },
+    "media": "c.media({ nom: 'studio-salle', alt: \"La salle de soin du Spring Studio : table de massage, linge plié, plante et bougies\", cadrage: '41% 52%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "reflexo-pied": {
+    "nom": "reflexo-pied",
+    "source": "recu/chaud/praticienne-travaillant-points-reflexes.jpg",
+    "role": "section-fond",
+    "alt": "Hélène presse la voûte plantaire d'un pied, en réflexologie",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ba94c4184965a6ab",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 42%"
+    },
+    "cadrage": "49% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1350,
+      "height": 900,
+      "source": [
+        1470,
+        900
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,42 fois (source de 1350 px après recadrage)"
+    ],
+    "fichiers": [
+      "reflexo-pied-640.webp",
+      "reflexo-pied-1280.webp",
+      "reflexo-pied-1920.webp",
+      "reflexo-pied-mobile-640.webp",
+      "reflexo-pied-mobile-1080.webp"
+    ],
+    "poids": {
+      "reflexo-pied-640.webp": 12446,
+      "reflexo-pied-1280.webp": 31092,
+      "reflexo-pied-1920.webp": 51128,
+      "reflexo-pied-mobile-640.webp": 15206,
+      "reflexo-pied-mobile-1080.webp": 30370
+    },
+    "media": "c.media({ nom: 'reflexo-pied', alt: \"Hélène presse la voûte plantaire d'un pied, en réflexologie\", cadrage: '49% 42%', cadrageMobile: '50% 42%', sizes: '100vw' })"
+  },
+  "bon-cadeau": {
+    "nom": "bon-cadeau",
+    "source": "recu/bon-cadeau-encorpsmieux.jpg",
+    "role": "vignette",
+    "alt": "Le bon cadeau d'En Corps Mieux, carte crème et dorée « Soin offert »",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0fdbc286922f4e0a",
+    "ratio": "2:1",
+    "largeurs": [
+      480,
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "26% 32%",
+    "sujet": {
+      "x": 9.4,
+      "y": 24.4,
+      "l": 31.3,
+      "h": 18.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.91,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.9,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.71,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.69,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1000,
+      "source": [
+        2000,
+        1037
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "bon-cadeau-480.webp",
+      "bon-cadeau-640.webp",
+      "bon-cadeau-1280.webp"
+    ],
+    "poids": {
+      "bon-cadeau-480.webp": 3602,
+      "bon-cadeau-640.webp": 5626,
+      "bon-cadeau-1280.webp": 15076
+    },
+    "media": "c.media({ nom: 'bon-cadeau', alt: \"Le bon cadeau d'En Corps Mieux, carte crème et dorée « Soin offert »\", cadrage: '26% 32%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 1' })"
+  },
+  "kobido": {
+    "nom": "kobido",
+    "source": "recu/chaud/kobido-vibration-rides-sourire.jpg",
+    "role": "carte-service",
+    "alt": "Kobido : Hélène travaille le visage d'une cliente allongée",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "fe07b1c6c6b566e0",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 62,
+      "top": 0,
+      "width": 1080,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [
+      "agrandie 1,08 fois (source de 1080 px après recadrage)"
+    ],
+    "fichiers": [
+      "kobido-480.webp",
+      "kobido-640.webp",
+      "kobido-1168.webp"
+    ],
+    "poids": {
+      "kobido-480.webp": 13086,
+      "kobido-640.webp": 19476,
+      "kobido-1168.webp": 41604
+    },
+    "media": "c.media({ nom: 'kobido', alt: \"Kobido : Hélène travaille le visage d'une cliente allongée\", cadrage: '50% 49%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "madero-coupe": {
+    "nom": "madero-coupe",
+    "source": "recu/chaud/praticienne-utilisant-coupe-suedoise.jpg",
+    "role": "carte-service",
+    "alt": "Madérothérapie : la coupe suédoise en bois glisse sur une jambe",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "7a9017c641688d0c",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "57% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 11.1,
+      "l": 96.3,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 250,
+      "top": 0,
+      "width": 1350,
+      "height": 900,
+      "source": [
+        1600,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "madero-coupe-480.webp",
+      "madero-coupe-640.webp",
+      "madero-coupe-1168.webp"
+    ],
+    "poids": {
+      "madero-coupe-480.webp": 7884,
+      "madero-coupe-640.webp": 12140,
+      "madero-coupe-1168.webp": 28914
+    },
+    "media": "c.media({ nom: 'madero-coupe', alt: \"Madérothérapie : la coupe suédoise en bois glisse sur une jambe\", cadrage: '57% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "madero-raclette": {
+    "nom": "madero-raclette",
+    "source": "recu/chaud/praticienne-utilisant-raclette-modelage.jpg",
+    "role": "galerie",
+    "alt": "Madérothérapie : la raclette en bois sur l'arrière de la cuisse",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "67bbd3b3efc6f0bc",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "57% 49%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 250,
+      "top": 0,
+      "width": 1350,
+      "height": 900,
+      "source": [
+        1600,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "madero-raclette-480.webp",
+      "madero-raclette-640.webp",
+      "madero-raclette-960.webp"
+    ],
+    "poids": {
+      "madero-raclette-480.webp": 9220,
+      "madero-raclette-640.webp": 14576,
+      "madero-raclette-960.webp": 27198
+    },
+    "media": "c.media({ nom: 'madero-raclette', alt: \"Madérothérapie : la raclette en bois sur l'arrière de la cuisse\", cadrage: '57% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "drainage": {
+    "nom": "drainage",
+    "source": "recu/chaud/praticienne-realisant-massage-manuel.jpg",
+    "role": "carte-service",
+    "alt": "Drainage lymphatique : les mains d'Hélène remontent le long de la cuisse",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7937a2b0589fc766",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "62% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 250,
+      "top": 0,
+      "width": 1350,
+      "height": 900,
+      "source": [
+        1600,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "drainage-480.webp",
+      "drainage-640.webp",
+      "drainage-1168.webp"
+    ],
+    "poids": {
+      "drainage-480.webp": 10086,
+      "drainage-640.webp": 15848,
+      "drainage-1168.webp": 36886
+    },
+    "media": "c.media({ nom: 'drainage', alt: \"Drainage lymphatique : les mains d'Hélène remontent le long de la cuisse\", cadrage: '62% 51%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "deep-dos": {
+    "nom": "deep-dos",
+    "source": "recu/chaud/praticienne-effectuant-massage-dos.jpg",
+    "role": "carte-service",
+    "alt": "Deep Tissue : pression lente des deux mains sur le haut du dos",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c90ff3f72ce5d6b4",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "59% 44%",
+    "sujet": {
+      "x": 2.3,
+      "y": 0,
+      "l": 97.7,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 17,
+      "top": 0,
+      "width": 1983,
+      "height": 1322,
+      "source": [
+        2000,
+        1322
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "deep-dos-480.webp",
+      "deep-dos-640.webp",
+      "deep-dos-1168.webp"
+    ],
+    "poids": {
+      "deep-dos-480.webp": 9010,
+      "deep-dos-640.webp": 13034,
+      "deep-dos-1168.webp": 28670
+    },
+    "media": "c.media({ nom: 'deep-dos', alt: \"Deep Tissue : pression lente des deux mains sur le haut du dos\", cadrage: '59% 44%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "shiatsu": {
+    "nom": "shiatsu",
+    "source": "recu/chaud/massage-shiatsu-dos.jpg",
+    "role": "carte-service",
+    "alt": "Shiatsu : pression des paumes le long du dos",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "a5e5c6c60c9cc05e",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "41% 57%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [
+      "agrandie 1,08 fois (source de 1080 px après recadrage)"
+    ],
+    "fichiers": [
+      "shiatsu-480.webp",
+      "shiatsu-640.webp",
+      "shiatsu-1168.webp"
+    ],
+    "poids": {
+      "shiatsu-480.webp": 9304,
+      "shiatsu-640.webp": 13692,
+      "shiatsu-1168.webp": 29628
+    },
+    "media": "c.media({ nom: 'shiatsu', alt: \"Shiatsu : pression des paumes le long du dos\", cadrage: '41% 57%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "moxa": {
+    "nom": "moxa",
+    "source": "recu/chaud/moxibustion-shiatsu.jpg",
+    "role": "galerie",
+    "alt": "Option moxibustion : le moxa d'armoise chauffe doucement un point du dos",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "130b8afe9a515b45",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 440,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1600,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 720 px après recadrage)"
+    ],
+    "fichiers": [
+      "moxa-480.webp",
+      "moxa-640.webp",
+      "moxa-960.webp"
+    ],
+    "poids": {
+      "moxa-480.webp": 13702,
+      "moxa-640.webp": 19620,
+      "moxa-960.webp": 32778
+    },
+    "media": "c.media({ nom: 'moxa', alt: \"Option moxibustion : le moxa d'armoise chauffe doucement un point du dos\", cadrage: '50% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "reflexo-cheville": {
+    "nom": "reflexo-cheville",
+    "source": "recu/chaud/praticienne-soutenant-mobilisant-pied.jpg",
+    "role": "carte-service",
+    "alt": "Réflexologie plantaire : Hélène soutient et mobilise le pied",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1af3073615275f31",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "51% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 250,
+      "top": 0,
+      "width": 1350,
+      "height": 900,
+      "source": [
+        1600,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "reflexo-cheville-480.webp",
+      "reflexo-cheville-640.webp",
+      "reflexo-cheville-1168.webp"
+    ],
+    "poids": {
+      "reflexo-cheville-480.webp": 8706,
+      "reflexo-cheville-640.webp": 13318,
+      "reflexo-cheville-1168.webp": 30530
+    },
+    "media": "c.media({ nom: 'reflexo-cheville', alt: \"Réflexologie plantaire : Hélène soutient et mobilise le pied\", cadrage: '51% 53%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "helene-debout": {
+    "nom": "helene-debout",
+    "source": "recu/chaud/massage-profond-mollet.jpg",
+    "role": "ouverture",
+    "alt": "Hélène debout, travaillant le mollet d'une cliente",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "47618a26069ad294",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1080,
+      1263
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "45% 42%"
+    },
+    "cadrage": "45% 44%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.2,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1263,
+      "height": 1579,
+      "source": [
+        1263,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "helene-debout-640.webp",
+      "helene-debout-1080.webp",
+      "helene-debout-1263.webp",
+      "helene-debout-mobile-640.webp",
+      "helene-debout-mobile-1080.webp"
+    ],
+    "poids": {
+      "helene-debout-640.webp": 37068,
+      "helene-debout-1080.webp": 71642,
+      "helene-debout-1263.webp": 88104,
+      "helene-debout-mobile-640.webp": 37936,
+      "helene-debout-mobile-1080.webp": 74314
+    },
+    "media": "c.media({ nom: 'helene-debout', alt: \"Hélène debout, travaillant le mollet d'une cliente\", cadrage: '45% 44%', cadrageMobile: '45% 42%', sizes: '100vw', priorite: true })"
+  },
+  "outils-bois": {
+    "nom": "outils-bois",
+    "source": "recu/chaud/collection-outils-bois-maderotherapie.jpg",
+    "role": "galerie",
+    "alt": "Les outils en bois de la madérothérapie devant une lampe de sel",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "818907b6f531297c",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 11.1,
+      "l": 100,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 136,
+      "top": 0,
+      "width": 1688,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "floue",
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "outils-bois-480.webp",
+      "outils-bois-640.webp",
+      "outils-bois-960.webp"
+    ],
+    "poids": {
+      "outils-bois-480.webp": 10356,
+      "outils-bois-640.webp": 14398,
+      "outils-bois-960.webp": 23142
+    },
+    "media": "c.media({ nom: 'outils-bois', alt: \"Les outils en bois de la madérothérapie devant une lampe de sel\", cadrage: '50% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "geste-rouleau": {
+    "nom": "geste-rouleau",
+    "source": "recu/chaud/praticienne-utilisant-rouleau-cubes.jpg",
+    "role": "galerie",
+    "alt": "Le rouleau à cubes en bois sur la jambe",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "083c5f1713f3fba2",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 408,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1600,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 720 px après recadrage)"
+    ],
+    "fichiers": [
+      "geste-rouleau-480.webp",
+      "geste-rouleau-640.webp",
+      "geste-rouleau-960.webp"
+    ],
+    "poids": {
+      "geste-rouleau-480.webp": 11286,
+      "geste-rouleau-640.webp": 16894,
+      "geste-rouleau-960.webp": 27816
+    },
+    "media": "c.media({ nom: 'geste-rouleau', alt: \"Le rouleau à cubes en bois sur la jambe\", cadrage: '50% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "geste-ventre": {
+    "nom": "geste-ventre",
+    "source": "recu/chaud/praticienne-realisant-modelage-abdominal.jpg",
+    "role": "galerie",
+    "alt": "Modelage du ventre aux mains",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "32ace20b309f117a",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 27%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.5,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.47,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 440,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1600,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 720 px après recadrage)"
+    ],
+    "fichiers": [
+      "geste-ventre-480.webp",
+      "geste-ventre-640.webp",
+      "geste-ventre-960.webp"
+    ],
+    "poids": {
+      "geste-ventre-480.webp": 14326,
+      "geste-ventre-640.webp": 21914,
+      "geste-ventre-960.webp": 37438
+    },
+    "media": "c.media({ nom: 'geste-ventre', alt: \"Modelage du ventre aux mains\", cadrage: '50% 27%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "geste-moxa": {
+    "nom": "geste-moxa",
+    "source": "recu/chaud/praticienne-appliquant-baton-moxa.jpg",
+    "role": "galerie",
+    "alt": "Le bâton de moxa tenu au-dessus de la nuque",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3758b4944c83251e",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 440,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1600,
+        900
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 720 px après recadrage)"
+    ],
+    "fichiers": [
+      "geste-moxa-480.webp",
+      "geste-moxa-640.webp",
+      "geste-moxa-960.webp"
+    ],
+    "poids": {
+      "geste-moxa-480.webp": 13678,
+      "geste-moxa-640.webp": 20060,
+      "geste-moxa-960.webp": 32064
+    },
+    "media": "c.media({ nom: 'geste-moxa', alt: \"Le bâton de moxa tenu au-dessus de la nuque\", cadrage: '50% 41%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "geste-rouleau-long": {
+    "nom": "geste-rouleau-long",
+    "source": "recu/chaud/maderotherapie-rouleau-long.jpg",
+    "role": "galerie",
+    "alt": "Le long rouleau de bois sur la jambe",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9c735ab129ed7616",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 11.1,
+      "l": 100,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 744,
+      "top": 0,
+      "width": 720,
+      "height": 900,
+      "source": [
+        1600,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 720 px après recadrage)"
+    ],
+    "fichiers": [
+      "geste-rouleau-long-480.webp",
+      "geste-rouleau-long-640.webp",
+      "geste-rouleau-long-960.webp"
+    ],
+    "poids": {
+      "geste-rouleau-long-480.webp": 9810,
+      "geste-rouleau-long-640.webp": 14174,
+      "geste-rouleau-long-960.webp": 23698
+    },
+    "media": "c.media({ nom: 'geste-rouleau-long', alt: \"Le long rouleau de bois sur la jambe\", cadrage: '50% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "contact-geste": {
+    "nom": "contact-geste",
+    "source": "recu/chaud/praticienne-travaillant-ouverture.jpg",
+    "role": "carte-service",
+    "alt": "Les mains d'Hélène travaillent la jambe, sur la serviette blanche",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "16d9fa65bb1733f6",
+    "ratio": "3:2",
+    "largeurs": [
+      480,
+      640,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 27%",
+    "sujet": {
+      "x": 10.7,
+      "y": 0,
+      "l": 55.6,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.63,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 157,
+      "top": 0,
+      "width": 1350,
+      "height": 900,
+      "source": [
+        1600,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "contact-geste-480.webp",
+      "contact-geste-640.webp",
+      "contact-geste-1168.webp"
+    ],
+    "poids": {
+      "contact-geste-480.webp": 9430,
+      "contact-geste-640.webp": 16110,
+      "contact-geste-1168.webp": 45660
+    },
+    "media": "c.media({ nom: 'contact-geste', alt: \"Les mains d'Hélène travaillent la jambe, sur la serviette blanche\", cadrage: '50% 27%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
+  },
+  "grok/huile-lin": {
+    "nom": "grok/huile-lin",
+    "source": "recu/grok/huile-lin.jpg",
+    "role": "ouverture",
+    "alt": "Un filet d'huile ambrée coule sur un linge de lin naturel",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "a821879e3ca7d4b9",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "58% 66%"
+    },
+    "cadrage": "58% 66%",
+    "sujet": {
+      "x": 4.5,
+      "y": 25,
+      "l": 90.9,
+      "h": 75
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.82,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 288,
+      "width": 1152,
+      "height": 1440,
+      "source": [
+        1152,
+        1728
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "sans 1920 px (source de 1152 px de large après recadrage) : agrandie par le navigateur sur les très grands écrans",
+      "agrandie 1,11 fois (source de 1152 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/huile-lin-640.webp",
+      "grok/huile-lin-1280.webp",
+      "grok/huile-lin-mobile-640.webp",
+      "grok/huile-lin-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/huile-lin-640.webp": 60510,
+      "grok/huile-lin-1280.webp": 146758,
+      "grok/huile-lin-mobile-640.webp": 60510,
+      "grok/huile-lin-mobile-1080.webp": 125940
+    },
+    "media": "c.media({ nom: 'grok/huile-lin', alt: \"Un filet d'huile ambrée coule sur un linge de lin naturel\", cadrage: '58% 66%', cadrageMobile: '58% 66%', sizes: '100vw', priorite: true })"
+  },
+  "grok/linge-armoise": {
+    "nom": "grok/linge-armoise",
+    "source": "recu/grok/linge-armoise.jpg",
+    "role": "section-fond",
+    "alt": "Linge de lin plié, brins d'armoise séchée et un petit bol d'huile",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "28db01029b34e5fe",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 59%"
+    },
+    "cadrage": "76% 59%",
+    "sujet": {
+      "x": 43.8,
+      "y": 16.7,
+      "l": 56.2,
+      "h": 72.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.91,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.63,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/linge-armoise-640.webp",
+      "grok/linge-armoise-1280.webp",
+      "grok/linge-armoise-1920.webp",
+      "grok/linge-armoise-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/linge-armoise-640.webp": 18122,
+      "grok/linge-armoise-1280.webp": 79880,
+      "grok/linge-armoise-1920.webp": 138222,
+      "grok/linge-armoise-mobile-640.webp": 78262
+    },
+    "media": "c.media({ nom: 'grok/linge-armoise', alt: \"Linge de lin plié, brins d'armoise séchée et un petit bol d'huile\", cadrage: '76% 59%', cadrageMobile: '50% 59%', sizes: '100vw' })"
+  },
+  "grok/rouleau-lin": {
+    "nom": "grok/rouleau-lin",
+    "source": "recu/grok/rouleau-lin.jpg",
+    "role": "404",
+    "alt": "Une serviette de lin pliée et un brin d'armoise sur du bois clair",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1de89407fa64a040",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 71%"
+    },
+    "cadrage": "52% 71%",
+    "sujet": {
+      "x": 18.8,
+      "y": 38.9,
+      "l": 62.5,
+      "h": 61.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.88,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)"
+    ],
+    "fichiers": [
+      "grok/rouleau-lin-640.webp",
+      "grok/rouleau-lin-1280.webp",
+      "grok/rouleau-lin-1600.webp",
+      "grok/rouleau-lin-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/rouleau-lin-640.webp": 18326,
+      "grok/rouleau-lin-1280.webp": 72892,
+      "grok/rouleau-lin-1600.webp": 108780,
+      "grok/rouleau-lin-mobile-640.webp": 65166
+    },
+    "media": "c.media({ nom: 'grok/rouleau-lin', alt: \"Une serviette de lin pliée et un brin d'armoise sur du bois clair\", cadrage: '52% 71%', cadrageMobile: '50% 71%', sizes: '100vw', ratio: '16 / 9' })"
+  }
+}

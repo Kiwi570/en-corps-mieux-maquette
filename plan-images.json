@@ -1,0 +1,223 @@
+[
+ {
+  "source": "recu/logo-clair.png",
+  "nom": "logo-source",
+  "role": "logo",
+  "alt": "En Corps Mieux by Ln"
+ },
+ {
+  "source": "recu/chaud/praticienne-travaillant-points-tension.jpg",
+  "nom": "ouverture-mains-dos",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "alt": "Les mains d'Hélène posées sur le dos d'une cliente, pendant un massage",
+  "beaute": 4
+ },
+ {
+  "source": "recu/chaud/massages-bien-etre-reflexologie.jpg",
+  "nom": "helene-portrait",
+  "role": "portrait",
+  "ratio": "4:5",
+  "mobile": "4:5",
+  "alt": "Hélène, praticienne en massage et réflexologie, assise au Spring Studio",
+  "beaute": 4,
+  "cadrage": [
+   50,
+   30
+  ],
+  "page": "helene"
+ },
+ {
+  "source": "recu/chaud/interieur-chaleureux-apaisant.jpg",
+  "nom": "studio-salle",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "alt": "La salle de soin du Spring Studio : table de massage, linge plié, plante et bougies",
+  "beaute": 4,
+  "page": "contact"
+ },
+ {
+  "source": "recu/chaud/praticienne-travaillant-points-reflexes.jpg",
+  "nom": "reflexo-pied",
+  "role": "section-fond",
+  "ratio": "3:2",
+  "mobile": "4:5",
+  "alt": "Hélène presse la voûte plantaire d'un pied, en réflexologie",
+  "beaute": 4,
+  "page": "tarifs"
+ },
+ {
+  "source": "recu/bon-cadeau-encorpsmieux.jpg",
+  "nom": "bon-cadeau",
+  "role": "vignette",
+  "ratio": "2:1",
+  "alt": "Le bon cadeau d'En Corps Mieux, carte crème et dorée « Soin offert »",
+  "beaute": 3
+ },
+ {
+  "source": "recu/chaud/kobido-vibration-rides-sourire.jpg",
+  "nom": "kobido",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "alt": "Kobido : Hélène travaille le visage d'une cliente allongée",
+  "beaute": 4,
+  "page": "soins"
+ },
+ {
+  "source": "recu/chaud/praticienne-utilisant-coupe-suedoise.jpg",
+  "nom": "madero-coupe",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "alt": "Madérothérapie : la coupe suédoise en bois glisse sur une jambe",
+  "beaute": 4
+ },
+ {
+  "source": "recu/chaud/praticienne-utilisant-raclette-modelage.jpg",
+  "nom": "madero-raclette",
+  "role": "galerie",
+  "ratio": "3:2",
+  "alt": "Madérothérapie : la raclette en bois sur l'arrière de la cuisse",
+  "beaute": 3
+ },
+ {
+  "source": "recu/chaud/praticienne-realisant-massage-manuel.jpg",
+  "nom": "drainage",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "alt": "Drainage lymphatique : les mains d'Hélène remontent le long de la cuisse",
+  "beaute": 3
+ },
+ {
+  "source": "recu/chaud/praticienne-effectuant-massage-dos.jpg",
+  "nom": "deep-dos",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "alt": "Deep Tissue : pression lente des deux mains sur le haut du dos",
+  "beaute": 4
+ },
+ {
+  "source": "recu/chaud/massage-shiatsu-dos.jpg",
+  "nom": "shiatsu",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "alt": "Shiatsu : pression des paumes le long du dos",
+  "beaute": 3
+ },
+ {
+  "source": "recu/chaud/moxibustion-shiatsu.jpg",
+  "nom": "moxa",
+  "role": "galerie",
+  "ratio": "4:5",
+  "alt": "Option moxibustion : le moxa d'armoise chauffe doucement un point du dos",
+  "beaute": 3
+ },
+ {
+  "source": "recu/chaud/praticienne-soutenant-mobilisant-pied.jpg",
+  "nom": "reflexo-cheville",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "alt": "Réflexologie plantaire : Hélène soutient et mobilise le pied",
+  "beaute": 3
+ },
+ {
+  "source": "recu/chaud/massage-profond-mollet.jpg",
+  "nom": "helene-debout",
+  "role": "ouverture",
+  "ratio": "4:5",
+  "mobile": "4:5",
+  "alt": "Hélène debout, travaillant le mollet d'une cliente",
+  "beaute": 4,
+  "page": "accueil",
+  "cadrage": [
+   45,
+   35
+  ],
+  "largeurs": [
+   640,
+   1080,
+   1263
+  ]
+ },
+ {
+  "source": "recu/chaud/collection-outils-bois-maderotherapie.jpg",
+  "nom": "outils-bois",
+  "role": "galerie",
+  "ratio": "3:2",
+  "alt": "Les outils en bois de la madérothérapie devant une lampe de sel",
+  "beaute": 3
+ },
+ {
+  "source": "recu/chaud/praticienne-utilisant-rouleau-cubes.jpg",
+  "nom": "geste-rouleau",
+  "role": "galerie",
+  "ratio": "4:5",
+  "alt": "Le rouleau à cubes en bois sur la jambe",
+  "beaute": 3
+ },
+ {
+  "source": "recu/chaud/praticienne-realisant-modelage-abdominal.jpg",
+  "nom": "geste-ventre",
+  "role": "galerie",
+  "ratio": "4:5",
+  "alt": "Modelage du ventre aux mains",
+  "beaute": 3
+ },
+ {
+  "source": "recu/chaud/praticienne-appliquant-baton-moxa.jpg",
+  "nom": "geste-moxa",
+  "role": "galerie",
+  "ratio": "4:5",
+  "alt": "Le bâton de moxa tenu au-dessus de la nuque",
+  "beaute": 3
+ },
+ {
+  "source": "recu/chaud/maderotherapie-rouleau-long.jpg",
+  "nom": "geste-rouleau-long",
+  "role": "galerie",
+  "ratio": "4:5",
+  "alt": "Le long rouleau de bois sur la jambe",
+  "beaute": 3
+ },
+ {
+  "source": "recu/chaud/praticienne-travaillant-ouverture.jpg",
+  "nom": "contact-geste",
+  "role": "carte-service",
+  "ratio": "3:2",
+  "alt": "Les mains d'Hélène travaillent la jambe, sur la serviette blanche",
+  "beaute": 3
+ },
+ {
+  "source": "recu/grok/huile-lin.jpg",
+  "nom": "grok/huile-lin",
+  "role": "ouverture",
+  "ratio": "4:5",
+  "mobile": "4:5",
+  "alt": "Un filet d'huile ambrée coule sur un linge de lin naturel",
+  "beaute": 4,
+  "consigne_scene": "a slow thin ribbon of amber organic massage oil pouring from a small glass bottle onto folded natural linen, close still life, warm side light, shallow depth of field, olive and clay tones, no hands, no room visible",
+  "emplacement": "page Tarifs, ouverture (à droite du titre)"
+ },
+ {
+  "source": "recu/grok/linge-armoise.jpg",
+  "nom": "grok/linge-armoise",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "alt": "Linge de lin plié, brins d'armoise séchée et un petit bol d'huile",
+  "beaute": 4,
+  "consigne_scene": "folded natural linen towels on light wood, a few sprigs of dried mugwort and a small ceramic bowl of amber oil on the right third, calm empty space of warm clay colour on the left, soft morning side light, no room visible, no hands",
+  "emplacement": "Accueil, fond de la section avis et bon cadeau"
+ },
+ {
+  "source": "recu/grok/rouleau-lin.jpg",
+  "nom": "grok/rouleau-lin",
+  "role": "404",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "alt": "Une serviette de lin pliée et un brin d'armoise sur du bois clair",
+  "beaute": 4,
+  "consigne_scene": "a single folded natural linen towel with one sprig of dried mugwort on pale wood, lots of calm empty space, warm soft light, minimal still life, no hands, no room visible",
+  "emplacement": "page 404, en tête"
+ }
+]

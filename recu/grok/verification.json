@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-14T20:04:06.506Z",
+  "plan": "/home/claude/en-corps-mieux-maquette/plan-images.json",
+  "attendus": 3,
+  "recus": 3,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [],
+  "images": [
+    {
+      "nom": "grok/huile-lin",
+      "attendu": "huile-lin.jpg",
+      "fichier": "huile-lin.jpg",
+      "priorite": null,
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/linge-armoise",
+      "attendu": "linge-armoise.jpg",
+      "fichier": "linge-armoise.jpg",
+      "priorite": null,
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/rouleau-lin",
+      "attendu": "rouleau-lin.jpg",
+      "fichier": "rouleau-lin.jpg",
+      "priorite": null,
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    }
+  ]
+}

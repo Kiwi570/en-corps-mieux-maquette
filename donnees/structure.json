@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "En Corps Mieux by Ln",
+  "description": "Massages bien-être et réflexologie à Lacroix-Falgarde, près de Toulouse : Kobido, madérothérapie, drainage lymphatique, pressothérapie JOLT, Deep Tissue, shiatsu et réflexologie plantaire, sur rendez-vous.",
+  "url": "https://en-corps-mieux-maquette.vercel.app/",
+  "telephone": "+33664005486",
+  "email": "contact@en-corps-mieux-by-ln.fr",
+  "address": { "@type": "PostalAddress", "streetAddress": "9 avenue de Falgarde", "postalCode": "31120", "addressLocality": "Lacroix-Falgarde", "addressCountry": "FR" },
+  "priceRange": "35 € – 120 €",
+  "sameAs": ["https://www.instagram.com/en_corps_mieux_by_ln/", "https://www.facebook.com/profile.php?id=61574378687964"]
+}
